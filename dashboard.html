@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Progress Dashboard — LearnVerse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LearnVerse Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="url(#dash-grad)" stroke-width="2.5" />
+            <path d="M10 16L15 21L22 11" stroke="url(#dash-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="4" fill="#06b6d4" />
+            <defs>
+              <linearGradient id="dash-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="cbse.html" class="nav-link" style="color: var(--accent-cyan-light); font-weight: 700;">CBSE 1–10 🎓</a></li>
+          <li><a href="index.html#subjects" class="nav-link">Realms</a></li>
+          <li><a href="playground.html" class="nav-link">Playground</a></li>
+          <li><a href="assistant.html" class="nav-link">AI Assistant</a></li>
+          <li><a href="dashboard.html" class="nav-link active">My Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="quiz.html" class="btn btn-outline nav-cta">Take Quiz 🏆</a>
+        </div>
+      </nav>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="realm-page-hero">
+      <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;">
+          <a href="index.html" class="back-link" style="margin-bottom: 0;">
+            <span>← Back to Universe</span>
+          </a>
+
+          <!-- Requirement 3: Clearly Visible Class Selector on Dashboard -->
+          <div class="class-selector-wrapper">
+            <span class="selector-label">My Class:</span>
+            <div class="custom-select-box">
+              <select id="dashClassSelect" class="class-dropdown" aria-label="Select CBSE Class">
+                <option value="1">Class 1</option>
+                <option value="2">Class 2</option>
+                <option value="3">Class 3</option>
+                <option value="4">Class 4</option>
+                <option value="5">Class 5</option>
+                <option value="6">Class 6</option>
+                <option value="7">Class 7</option>
+                <option value="8">Class 8</option>
+                <option value="9">Class 9</option>
+                <option value="10" selected>Class 10</option>
+              </select>
+              <span class="dropdown-chevron">▼</span>
+            </div>
+            <a href="cbse.html" class="btn btn-primary btn-sm" style="padding: 0.35rem 0.8rem; font-size: 0.82rem;">
+              <span>Open Class Hub ↗</span>
+            </a>
+          </div>
+        </div>
+        <div class="badge-pill">
+          <span>📊 Learning Analytics & Mastery</span>
+        </div>
+        <h1 class="realm-hero-title">
+          My Learning <span class="gradient-text-cyan">Dashboard</span>
+        </h1>
+        <p class="realm-hero-desc">
+          Track your course completion, quiz XP, daily streaks, and coding milestones. Saved automatically to your browser's Local Storage!
+        </p>
+
+        <!-- Top Profile & Quick Summary Cards -->
+        <div class="dashboard-stats-grid">
+          
+          <div class="dash-stat-card card-purple">
+            <div class="stat-icon-wrapper">⭐</div>
+            <div class="stat-content">
+              <span class="stat-title">Total Learning XP</span>
+              <h2 class="stat-val" id="dashTotalXp">140 XP</h2>
+              <span class="stat-sub">Level 2 Apprentice</span>
+            </div>
+          </div>
+
+          <div class="dash-stat-card card-cyan">
+            <div class="stat-icon-wrapper">🔥</div>
+            <div class="stat-content">
+              <span class="stat-title">Daily Streak</span>
+              <h2 class="stat-val" id="dashStreak">1 Day</h2>
+              <span class="stat-sub">Keep learning daily!</span>
+            </div>
+          </div>
+
+          <div class="dash-stat-card card-purple">
+            <div class="stat-icon-wrapper">📚</div>
+            <div class="stat-content">
+              <span class="stat-title">Lessons Completed</span>
+              <h2 class="stat-val" id="dashLessonsCount">6 / 12</h2>
+              <span class="stat-sub">Across 6 Realms</span>
+            </div>
+          </div>
+
+          <div class="dash-stat-card card-cyan">
+            <div class="stat-icon-wrapper">🏆</div>
+            <div class="stat-content">
+              <span class="stat-title">Quiz High Score</span>
+              <h2 class="stat-val" id="dashQuizScore">100 / 100</h2>
+              <span class="stat-sub">Quiz Arena Record</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Charts & Activity Row -->
+        <div class="dashboard-charts-grid">
+          
+          <!-- Overall Curriculum Progress (Circular Chart) -->
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h3>Overall Mastery Progress</h3>
+              <span class="card-tag">Curriculum</span>
+            </div>
+
+            <div class="progress-circle-wrapper">
+              <svg class="progress-ring" viewBox="0 0 160 160">
+                <defs>
+                  <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#8b5cf6" />
+                    <stop offset="100%" stop-color="#06b6d4" />
+                  </linearGradient>
+                </defs>
+                <circle class="ring-bg" cx="80" cy="80" r="65" />
+                <circle class="ring-fill" id="ringFill" cx="80" cy="80" r="65" stroke-dasharray="408.4" stroke-dashoffset="102.1" />
+              </svg>
+              <div class="circle-center-text">
+                <span class="circle-percent" id="circlePercent">75%</span>
+                <span class="circle-label">Completed</span>
+              </div>
+            </div>
+
+            <p style="text-align: center; color: var(--text-secondary); font-size: 0.9rem; margin-top: 1rem;">
+              You have unlocked 75% of core Phase 1 and Phase 2 curriculum concepts!
+            </p>
+          </div>
+
+          <!-- Subject Breakdown Horizontal Bars -->
+          <div class="dash-card">
+            <div class="dash-card-header">
+              <h3>Realm Breakdown</h3>
+              <span class="card-tag">5 Subjects</span>
+            </div>
+
+            <div class="bar-chart-container">
+              
+              <div class="chart-bar-item">
+                <div class="bar-info">
+                  <span>🔬 Science Lab</span>
+                  <span id="barValScience">80%</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill cyan-fill" style="width: 80%;"></div>
+                </div>
+              </div>
+
+              <div class="chart-bar-item">
+                <div class="bar-info">
+                  <span>📐 Maths Zone</span>
+                  <span id="barValMaths">75%</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill purple-fill" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <div class="chart-bar-item">
+                <div class="bar-info">
+                  <span>💻 Coding Academy</span>
+                  <span id="barValCoding">85%</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill cyan-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+
+              <div class="chart-bar-item">
+                <div class="bar-info">
+                  <span>🤖 AI & Technology</span>
+                  <span id="barValAi">70%</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill purple-fill" style="width: 70%;"></div>
+                </div>
+              </div>
+
+              <div class="chart-bar-item">
+                <div class="bar-info">
+                  <span>🌍 GK Explorer</span>
+                  <span id="barValGk">65%</span>
+                </div>
+                <div class="bar-track">
+                  <div class="bar-fill cyan-fill" style="width: 65%;"></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Recent Activities & Danger Zone -->
+        <div class="dashboard-actions-row">
+          <div class="dash-card" style="width: 100%;">
+            <div class="dash-card-header">
+              <h3>Recent Learning Actions</h3>
+              <button class="btn btn-secondary btn-sm" id="resetProgressBtn" style="color: #f87171; border-color: rgba(239, 68, 68, 0.3);">
+                <span>Reset All Progress 🗑️</span>
+              </button>
+            </div>
+
+            <ul class="activity-timeline" id="activityList">
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-content">
+                  <strong>Completed Quiz Arena Challenge</strong>
+                  <span class="timeline-time">Today • +100 XP</span>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-content">
+                  <strong>Explored Pythagorean Theorem Solver in Maths Zone</strong>
+                  <span class="timeline-time">Today • +20 XP</span>
+                </div>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-dot"></span>
+                <div class="timeline-content">
+                  <strong>Ran Live HTML & CSS in Coding Playground</strong>
+                  <span class="timeline-time">Today • +20 XP</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Confirmation Modal for Resetting Progress -->
+  <div class="modal-backdrop" id="resetModal" style="display: none;">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 style="color: #f87171;">⚠️ Reset Learning Progress?</h3>
+      </div>
+      <div class="modal-body">
+        <p>Are you sure you want to reset your XP, streaks, and quiz records? This will clear all data stored in your browser's Local Storage.</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary btn-sm" id="cancelResetBtn">Cancel</button>
+        <button class="btn btn-primary btn-sm" id="confirmResetBtn" style="background: #ef4444;">Yes, Reset Everything</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+        </a>
+        <p class="footer-tagline">
+          Empowering curious minds to explore science, math, coding, and technology.
+        </p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="playground.html">Playground</a></li>
+          <li><a href="assistant.html">AI Assistant</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Realms</h4>
+        <ul>
+          <li><a href="science.html">Science Lab</a></li>
+          <li><a href="maths.html">Maths Zone</a></li>
+          <li><a href="coding.html">Coding Academy</a></li>
+          <li><a href="quiz.html">Quiz Arena</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 LearnVerse. Phase 3 Release.</p>
+        <p class="footer-credit">Built with 💜 and 🩵 for future builders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-notification" id="toastNotification">
+    <span class="toast-icon">✨</span>
+    <span class="toast-message" id="toastMessage">Dashboard Loaded!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

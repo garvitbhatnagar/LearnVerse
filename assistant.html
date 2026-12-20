@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Study Assistant — LearnVerse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LearnVerse Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="url(#ast-grad)" stroke-width="2.5" />
+            <path d="M10 16L15 21L22 11" stroke="url(#ast-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="4" fill="#a855f7" />
+            <defs>
+              <linearGradient id="ast-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#subjects" class="nav-link">Realms</a></li>
+          <li><a href="playground.html" class="nav-link">Playground</a></li>
+          <li><a href="assistant.html" class="nav-link active">AI Assistant</a></li>
+          <li><a href="dashboard.html" class="nav-link">My Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="dashboard.html" class="btn btn-outline nav-cta">XP Tracker</a>
+        </div>
+      </nav>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="realm-page-hero">
+      <div class="container">
+        <a href="index.html" class="back-link">
+          <span>← Back to Universe</span>
+        </a>
+        <div class="badge-pill">
+          <span>🤖 24/7 Personal Study Companion</span>
+        </div>
+        <h1 class="realm-hero-title">
+          LearnVerse <span class="gradient-text-purple">Study Assistant</span>
+        </h1>
+        <p class="realm-hero-desc">
+          Have a question about Science, Mathematics, Coding, or AI? Ask your study companion below.
+        </p>
+
+        <!-- API Ready Notice Banner -->
+        <div class="api-notice-banner">
+          <span class="notice-icon">ℹ️</span>
+          <div>
+            <strong>Interactive Prototype Notice:</strong>
+            This assistant is running on the local LearnVerse educational knowledge base. It is prepared for future live AI API integration (via secure server-side environment variables).
+          </div>
+        </div>
+
+        <!-- Chat Container -->
+        <div class="chat-container">
+          
+          <!-- Chat Header -->
+          <div class="chat-header">
+            <div class="chat-bot-profile">
+              <div class="bot-avatar">🤖</div>
+              <div>
+                <h4 class="bot-name">VerseBot AI</h4>
+                <span class="bot-status"><span class="status-dot"></span> Ready to help you learn</span>
+              </div>
+            </div>
+            <button class="btn btn-secondary btn-sm" id="clearChatBtn">Clear Chat</button>
+          </div>
+
+          <!-- Suggested Prompt Pills -->
+          <div class="chat-suggestions">
+            <span class="suggestions-label">Try asking:</span>
+            <button class="suggestion-chip">What is Newton's Second Law?</button>
+            <button class="suggestion-chip">How do I center a div in CSS?</button>
+            <button class="suggestion-chip">Explain the Pythagorean Theorem</button>
+            <button class="suggestion-chip">What is a Neural Network?</button>
+            <button class="suggestion-chip">Why is DNA called the blueprint of life?</button>
+          </div>
+
+          <!-- Messages Stream Window -->
+          <div class="chat-messages" id="chatMessages">
+            <!-- Initial Bot Message -->
+            <div class="chat-message bot-msg">
+              <div class="msg-avatar">🤖</div>
+              <div class="msg-bubble">
+                <p>Hello, curious learner! 👋 I am your <strong>LearnVerse Study Companion</strong>.</p>
+                <p style="margin-top: 0.5rem;">
+                  Ask me anything about physics, chemistry, biology, math formulas, HTML, CSS, JavaScript, or AI concepts. You can also click any suggested question above!
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chat Input Bar -->
+          <form class="chat-input-bar" id="chatForm">
+            <input 
+              type="text" 
+              id="chatInput" 
+              class="chat-input-field" 
+              placeholder="Ask an educational question... (e.g. 'How does gravity work?')" 
+              autocomplete="off" 
+              required
+            >
+            <button type="submit" class="btn btn-primary chat-send-btn" id="sendBtn">
+              <span>Send</span>
+              <span class="btn-arrow">➤</span>
+            </button>
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+        </a>
+        <p class="footer-tagline">
+          Empowering curious minds to explore science, math, coding, and technology.
+        </p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="playground.html">Playground</a></li>
+          <li><a href="assistant.html">AI Assistant</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Realms</h4>
+        <ul>
+          <li><a href="science.html">Science Lab</a></li>
+          <li><a href="maths.html">Maths Zone</a></li>
+          <li><a href="coding.html">Coding Academy</a></li>
+          <li><a href="quiz.html">Quiz Arena</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 LearnVerse. Phase 3 Release.</p>
+        <p class="footer-credit">Built with 💜 and 🩵 for future builders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-notification" id="toastNotification">
+    <span class="toast-icon">✨</span>
+    <span class="toast-message" id="toastMessage">Assistant Online!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

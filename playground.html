@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding Playground — LearnVerse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LearnVerse Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="url(#play-grad)" stroke-width="2.5" />
+            <path d="M10 16L15 21L22 11" stroke="url(#play-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="4" fill="#06b6d4" />
+            <defs>
+              <linearGradient id="play-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#subjects" class="nav-link">Realms</a></li>
+          <li><a href="playground.html" class="nav-link active">Playground</a></li>
+          <li><a href="assistant.html" class="nav-link">AI Assistant</a></li>
+          <li><a href="dashboard.html" class="nav-link">My Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="dashboard.html" class="btn btn-outline nav-cta">XP Tracker</a>
+        </div>
+      </nav>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="realm-page-hero" style="padding-bottom: 1.5rem;">
+      <div class="container">
+        <a href="coding.html" class="back-link">
+          <span>← Back to Coding Academy</span>
+        </a>
+        <div class="badge-pill">
+          <span>⚡ Interactive Web IDE</span>
+        </div>
+        <h1 class="realm-hero-title">
+          Live <span class="gradient-text-cyan">Coding Playground</span>
+        </h1>
+        <p class="realm-hero-desc">
+          Write HTML, CSS, and JavaScript in separate dedicated editors. Click <strong>Run Code ⚡</strong> to execute your code inside a secure sandboxed iframe!
+        </p>
+
+        <!-- Playground Controls Bar -->
+        <div class="playground-toolbar">
+          <div class="toolbar-left">
+            <label for="templateSelect" class="toolbar-label">Load Template:</label>
+            <select id="templateSelect" class="toolbar-select">
+              <option value="counter">Interactive Click Counter 🔢</option>
+              <option value="neon">Neon Glowing Card ✨</option>
+              <option value="clock">Live Digital Clock ⏰</option>
+              <option value="blank">Blank Slate 📄</option>
+            </select>
+          </div>
+
+          <div class="toolbar-actions">
+            <button class="btn btn-secondary btn-sm" id="resetCodeBtn" title="Reset to initial template">
+              <span>Reset 🔄</span>
+            </button>
+            <button class="btn btn-primary btn-sm" id="runPlaygroundBtn" title="Execute code in sandboxed preview">
+              <span>Run Code ⚡</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- 3-Tab Editor & Preview System -->
+        <div class="ide-container">
+          
+          <!-- Left: Code Editors Column -->
+          <div class="ide-editor-column">
+            <!-- Code Tab Switches -->
+            <div class="editor-tabs-header">
+              <button class="editor-tab-btn active" data-editor="html">
+                <span class="tab-indicator html-dot"></span> HTML
+              </button>
+              <button class="editor-tab-btn" data-editor="css">
+                <span class="tab-indicator css-dot"></span> CSS
+              </button>
+              <button class="editor-tab-btn" data-editor="js">
+                <span class="tab-indicator js-dot"></span> JavaScript
+              </button>
+            </div>
+
+            <!-- HTML Editor Area -->
+            <div class="editor-pane active" id="pane-html">
+              <textarea id="htmlCode" class="code-textarea" spellcheck="false" placeholder="<!-- Write your HTML code here -->"></textarea>
+            </div>
+
+            <!-- CSS Editor Area -->
+            <div class="editor-pane" id="pane-css">
+              <textarea id="cssCode" class="code-textarea" spellcheck="false" placeholder="/* Write your CSS styles here */"></textarea>
+            </div>
+
+            <!-- JS Editor Area -->
+            <div class="editor-pane" id="pane-js">
+              <textarea id="jsCode" class="code-textarea" spellcheck="false" placeholder="// Write your JavaScript logic here"></textarea>
+            </div>
+          </div>
+
+          <!-- Right: Live Preview Output Column -->
+          <div class="ide-preview-column">
+            <div class="preview-header">
+              <div class="preview-dots">
+                <span class="code-dot dot-red"></span>
+                <span class="code-dot dot-yellow"></span>
+                <span class="code-dot dot-green"></span>
+              </div>
+              <span class="preview-title">Sandboxed Live Output</span>
+              <button class="btn-clear-preview" id="refreshPreviewBtn" title="Refresh Preview">↻</button>
+            </div>
+            
+            <div class="preview-frame-wrapper">
+              <!-- Secure isolated sandboxed iframe -->
+              <iframe id="liveFrame" title="Sandboxed Code Preview" sandbox="allow-scripts allow-modals"></iframe>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Beginner Tips Box -->
+        <div class="callout-box" style="margin-top: 2rem;">
+          <strong>💡 Beginner Tip:</strong> Your code is running inside a secure, sandboxed browser container (<code>sandbox="allow-scripts"</code>). Try modifying the button color in the <strong>CSS</strong> tab or changing the text in the <strong>HTML</strong> tab, then hit <strong>Run Code ⚡</strong>!
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+        </a>
+        <p class="footer-tagline">
+          Empowering curious minds to explore science, math, coding, and technology.
+        </p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="playground.html">Playground</a></li>
+          <li><a href="assistant.html">AI Assistant</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Realms</h4>
+        <ul>
+          <li><a href="science.html">Science Lab</a></li>
+          <li><a href="maths.html">Maths Zone</a></li>
+          <li><a href="coding.html">Coding Academy</a></li>
+          <li><a href="quiz.html">Quiz Arena</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 LearnVerse. Phase 3 Release.</p>
+        <p class="footer-credit">Built with 💜 and 🩵 for future builders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-notification" id="toastNotification">
+    <span class="toast-icon">✨</span>
+    <span class="toast-message" id="toastMessage">Playground Ready!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

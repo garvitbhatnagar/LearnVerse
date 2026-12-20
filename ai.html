@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI & Technology — LearnVerse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LearnVerse Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="url(#ai-grad)" stroke-width="2.5" />
+            <path d="M10 16L15 21L22 11" stroke="url(#ai-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="4" fill="#a855f7" />
+            <defs>
+              <linearGradient id="ai-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="science.html" class="nav-link">Science Lab</a></li>
+          <li><a href="maths.html" class="nav-link">Maths Zone</a></li>
+          <li><a href="coding.html" class="nav-link">Coding Academy</a></li>
+          <li><a href="ai.html" class="nav-link active">AI & Tech</a></li>
+          <li><a href="gk.html" class="nav-link">GK Explorer</a></li>
+          <li><a href="quiz.html" class="nav-link">Quiz Arena</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="index.html#subjects" class="btn btn-outline nav-cta">All Realms</a>
+        </div>
+      </nav>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="realm-page-hero">
+      <div class="container">
+        <a href="index.html#subjects" class="back-link">
+          <span>← Back to Learning Realms</span>
+        </a>
+        <div class="badge-pill">
+          <span>🤖 Next-Generation Intelligence</span>
+        </div>
+        <h1 class="realm-hero-title">
+          Explore <span class="gradient-text-purple">AI & Technology</span>
+        </h1>
+        <p class="realm-hero-desc">
+          Understand how computers think, learn, and interact with the physical world. From basic silicon logic gates to deep neural networks and autonomous robots.
+        </p>
+
+        <!-- Category Tabs -->
+        <div class="tabs-wrapper">
+          <div class="tabs-nav" role="tablist">
+            <button class="tab-btn active" data-tab="ai-basics" role="tab" aria-selected="true">
+              <span>🧠 AI Basics</span>
+            </button>
+            <button class="tab-btn" data-tab="machine-learning" role="tab" aria-selected="false">
+              <span>📈 Machine Learning</span>
+            </button>
+            <button class="tab-btn" data-tab="robotics" role="tab" aria-selected="false">
+              <span>🦾 Robotics</span>
+            </button>
+            <button class="tab-btn" data-tab="computer-basics" role="tab" aria-selected="false">
+              <span>💻 Computer Fundamentals</span>
+            </button>
+            <button class="tab-btn" data-tab="latest-tech" role="tab" aria-selected="false">
+              <span>🔮 Frontier Tech</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 1: AI BASICS
+             ========================================== -->
+        <div class="tab-pane active" id="ai-basics" role="tabpanel">
+          <div class="lesson-grid">
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Foundations</span>
+                <span class="card-tag">Concept 1</span>
+              </div>
+              <h3>What is Artificial Intelligence?</h3>
+              <p>
+                Artificial Intelligence (AI) is the science of training computer systems to perform tasks that traditionally require human intelligence—such as recognizing visual patterns, translating languages, and making strategic choices.
+              </p>
+
+              <div class="callout-box">
+                <strong>Narrow AI (Weak AI):</strong> Specialized in one single domain (e.g. Chess engines, Face Unlock, Speech Recognition). Every current AI system is Narrow AI.<br><br>
+                <strong>Artificial General Intelligence (AGI):</strong> Hypothetical future AI capable of learning and reasoning across all domains at or beyond human level.
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Milestones</span>
+                <span class="card-tag">Concept 2</span>
+              </div>
+              <h3>The Turing Test & History</h3>
+              <p>
+                Proposed by Alan Turing in 1950, the Turing Test evaluates whether a machine can exhibit conversational behavior indistinguishable from a human.
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">Input -> Neural Weights -> Output</div>
+                <div class="formula-desc">Simulating cognitive pattern recognition</div>
+              </div>
+
+              <p>
+                <strong>Did you know?</strong> In 1997, IBM's Deep Blue became the first computer chess system to defeat a reigning world chess champion (Garry Kasparov).
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 2: MACHINE LEARNING
+             ========================================== -->
+        <div class="tab-pane" id="machine-learning" role="tabpanel">
+          <div class="lesson-grid">
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">The Three Paradigms</span>
+                <span class="card-tag">Core ML</span>
+              </div>
+              <h3>How Machines Learn from Data</h3>
+              <p>
+                Traditional programming gives the computer explicit step-by-step rules. Machine Learning feeds the computer data and answers, allowing the algorithm to discover the underlying mathematical rules automatically!
+              </p>
+
+              <div class="callout-box">
+                <strong>1. Supervised Learning:</strong> Learning with labeled examples (e.g. photos tagged "cat" or "dog").<br><br>
+                <strong>2. Unsupervised Learning:</strong> Discovering hidden clusters without labels (e.g. grouping customer shopping habits).<br><br>
+                <strong>3. Reinforcement Learning:</strong> Learning through rewards and penalties (e.g. teaching an AI to play video games or walk).
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Deep Learning</span>
+                <span class="card-tag">Neural Nets</span>
+              </div>
+              <h3>Artificial Neural Networks</h3>
+              <p>
+                Inspired by the billions of interconnected neurons in human brains, artificial neural networks arrange software "neurons" in layers that detect increasingly complex patterns.
+              </p>
+
+              <div class="callout-box">
+                <strong>Input Layer:</strong> Raw pixels or words.<br>
+                <strong>Hidden Layers:</strong> Edges -> Shapes -> Eyes -> Faces.<br>
+                <strong>Output Layer:</strong> Probability prediction ("98% Human Face").
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 3: ROBOTICS
+             ========================================== -->
+        <div class="tab-pane" id="robotics" role="tabpanel">
+          <div class="lesson-grid">
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Sensory & Motion</span>
+                <span class="card-tag">Robotics</span>
+              </div>
+              <h3>Sensors, Actuators & Control</h3>
+              <p>
+                A robot is an autonomous or semi-autonomous machine designed to sense its environment, process data, and carry out physical movements.
+              </p>
+
+              <div class="callout-box">
+                <strong>Sensors (The Eyes & Ears):</strong> Ultrasonic distance sensors, LiDAR, gyroscopes, cameras.<br><br>
+                <strong>Controller (The Brain):</strong> Microcontrollers (Arduino/Raspberry Pi) and neural inference chips.<br><br>
+                <strong>Actuators (The Muscles):</strong> Stepper motors, hydraulic pistons, and servo joints.
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Autonomous Vehicles</span>
+                <span class="card-tag">Applications</span>
+              </div>
+              <h3>Autonomous Navigation & SLAM</h3>
+              <p>
+                Self-driving cars and planetary rovers like NASA's Curiosity use <strong>SLAM (Simultaneous Localization and Mapping)</strong> to build a 3D map of unknown terrain while simultaneously pinpointing their location within it.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 4: COMPUTER FUNDAMENTALS
+             ========================================== -->
+        <div class="tab-pane" id="computer-basics" role="tabpanel">
+          <div class="lesson-grid">
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Hardware</span>
+                <span class="card-tag">Fundamentals</span>
+              </div>
+              <h3>CPU, RAM & Long-Term Storage</h3>
+              <p>
+                Every smartphone, gaming console, and supercomputer shares the exact same core hardware anatomy.
+              </p>
+
+              <div class="callout-box">
+                <strong>CPU (Central Processing Unit):</strong> The lightning-fast calculating engine executing billions of clock cycles per second.<br><br>
+                <strong>RAM (Random Access Memory):</strong> Ultra-fast temporary scratchpad. Data vanishes when powered off.<br><br>
+                <strong>SSD / Storage:</strong> Permanent storage where your operating system, games, and photos remain safe.
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Binary Code</span>
+                <span class="card-tag">Information</span>
+              </div>
+              <h3>The Language of 0s and 1s (Binary)</h3>
+              <p>
+                Computers use microscopic electrical switches called transistors. A switch is either ON (1) or OFF (0).
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">1 Byte = 8 Bits (e.g. 01000001 = "A")</div>
+                <div class="formula-desc">Base-2 number system powers all digital data</div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 5: LATEST TECHNOLOGY (Sample Lab Content)
+             ========================================== -->
+        <div class="tab-pane" id="latest-tech" role="tabpanel">
+          <div class="lesson-grid">
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Emerging Tech</span>
+                <span class="card-tag">Sample Preview</span>
+              </div>
+              <h3>Large Language Models (LLMs) & Transformers</h3>
+              <p>
+                Modern generative AI models are trained on hundreds of billions of text parameters using the self-attention transformer architecture to generate human-like prose, code, and explanations.
+              </p>
+
+              <div class="callout-box">
+                <strong>Tokenization:</strong> Text is broken into numeric token fragments.<br>
+                <strong>Self-Attention:</strong> The model evaluates contextual relationships between every word in a sentence simultaneously.
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Quantum Physics</span>
+                <span class="card-tag">Future Frontier</span>
+              </div>
+              <h3>Quantum Computing & Qubits</h3>
+              <p>
+                While traditional computers use bits (0 or 1), quantum computers leverage <strong>qubits</strong> that can exist in a superposition of both 0 and 1 simultaneously, unlocking unprecedented speed for cryptography and molecular simulations.
+              </p>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+        </a>
+        <p class="footer-tagline">
+          Empowering curious minds to explore science, math, coding, and technology.
+        </p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#subjects">All Realms</a></li>
+          <li><a href="quiz.html">Quiz Arena</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Realms</h4>
+        <ul>
+          <li><a href="science.html">Science Lab</a></li>
+          <li><a href="maths.html">Maths Zone</a></li>
+          <li><a href="coding.html">Coding Academy</a></li>
+          <li><a href="ai.html">AI & Technology</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 LearnVerse. Phase 2 Release.</p>
+        <p class="footer-credit">Built with 💜 and 🩵 for future builders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

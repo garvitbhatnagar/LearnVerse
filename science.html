@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Science Lab — LearnVerse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LearnVerse Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="url(#sci-grad)" stroke-width="2.5" />
+            <path d="M10 16L15 21L22 11" stroke="url(#sci-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="4" fill="#06b6d4" />
+            <defs>
+              <linearGradient id="sci-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="science.html" class="nav-link active">Science Lab</a></li>
+          <li><a href="maths.html" class="nav-link">Maths Zone</a></li>
+          <li><a href="coding.html" class="nav-link">Coding Academy</a></li>
+          <li><a href="ai.html" class="nav-link">AI & Tech</a></li>
+          <li><a href="gk.html" class="nav-link">GK Explorer</a></li>
+          <li><a href="quiz.html" class="nav-link">Quiz Arena</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="index.html#subjects" class="btn btn-outline nav-cta">All Realms</a>
+        </div>
+      </nav>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="realm-page-hero">
+      <div class="container">
+        <a href="index.html#subjects" class="back-link">
+          <span>← Back to Learning Realms</span>
+        </a>
+        <div class="badge-pill">
+          <span>🔬 Interactive Laboratory</span>
+        </div>
+        <h1 class="realm-hero-title">
+          Welcome to the <span class="gradient-text-cyan">Science Lab</span>
+        </h1>
+        <p class="realm-hero-desc">
+          Unravel the laws governing reality. Switch between Physics, Chemistry, and Biology to explore fundamental principles, key formulas, and practical real-world applications.
+        </p>
+
+        <!-- Category Tabs -->
+        <div class="tabs-wrapper">
+          <div class="tabs-nav" role="tablist">
+            <button class="tab-btn active" data-tab="physics" role="tab" aria-selected="true">
+              <span>⚡ Physics</span>
+            </button>
+            <button class="tab-btn" data-tab="chemistry" role="tab" aria-selected="false">
+              <span>🧪 Chemistry</span>
+            </button>
+            <button class="tab-btn" data-tab="biology" role="tab" aria-selected="false">
+              <span>🧬 Biology</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 1: PHYSICS
+             ========================================== -->
+        <div class="tab-pane active" id="physics" role="tabpanel">
+          <div class="lesson-grid">
+            
+            <!-- Lesson 1: Newton's Laws -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Classical Mechanics</span>
+                <span class="card-tag">Lesson 1</span>
+              </div>
+              <h3>Newton's Laws of Motion</h3>
+              <p>
+                Motion describes how objects change position over time. Isaac Newton formulated three foundational laws that describe the link between a body and the forces acting upon it.
+              </p>
+              
+              <div class="callout-box">
+                <strong>First Law (Inertia):</strong> An object stays at rest, or continues moving in a straight line, unless acted on by an external net force.
+              </div>
+
+              <div class="formula-box">
+                <div class="formula-display">F = m × a</div>
+                <div class="formula-desc">Force (Newtons) = Mass (kg) × Acceleration (m/s²)</div>
+              </div>
+
+              <p>
+                <strong>Real-World Example:</strong> When a rocket launches into space, its engines propel gas downward, which pushes the rocket upward with equal and opposite force (Newton's 3rd Law).
+              </p>
+            </article>
+
+            <!-- Lesson 2: Work & Energy -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Thermodynamics</span>
+                <span class="card-tag">Lesson 2</span>
+              </div>
+              <h3>Work, Kinetic & Potential Energy</h3>
+              <p>
+                Energy cannot be created or destroyed; it merely changes forms. The total energy in an isolated system remains strictly constant.
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">KE = ½ · m · v²</div>
+                <div class="formula-desc">Kinetic Energy = Half × Mass × Velocity squared</div>
+              </div>
+
+              <div class="formula-box">
+                <div class="formula-display">PE = m · g · h</div>
+                <div class="formula-desc">Gravitational Potential Energy = Mass × Gravity × Height</div>
+              </div>
+
+              <p>
+                <strong>Real-World Example:</strong> At the very peak of a roller coaster, the cart possesses maximum potential energy. As it plunges downward, potential energy transforms into roaring kinetic speed.
+              </p>
+            </article>
+
+            <!-- Lesson 3: Light & Waves -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Optics & Waves</span>
+                <span class="card-tag">Lesson 3</span>
+              </div>
+              <h3>Light, Reflection & Refraction</h3>
+              <p>
+                Light behaves as both a wave and a particle (photon). When light transitions between different materials (like air into water), it changes speed and bends—a phenomenon called refraction.
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">c = 3.0 × 10⁸ m/s</div>
+                <div class="formula-desc">Speed of light in a vacuum (universal constant)</div>
+              </div>
+
+              <p>
+                <strong>Real-World Example:</strong> Dip a pencil halfway into a clear glass of water. Because light travels slower in water than in air, the pencil looks broken or bent at the water's surface!
+              </p>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 2: CHEMISTRY
+             ========================================== -->
+        <div class="tab-pane" id="chemistry" role="tabpanel">
+          <div class="lesson-grid">
+            
+            <!-- Lesson 1: Atomic Structure -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Atomic Theory</span>
+                <span class="card-tag">Lesson 1</span>
+              </div>
+              <h3>The Architecture of the Atom</h3>
+              <p>
+                Everything around you is composed of atoms. At the core sits a dense nucleus surrounded by a cloud of orbiting subatomic particles.
+              </p>
+
+              <div class="callout-box">
+                <strong>Protons:</strong> Positively charged (+), defines the element.<br>
+                <strong>Neutrons:</strong> Neutral charge (0), stabilizes the nucleus.<br>
+                <strong>Electrons:</strong> Negatively charged (-), determines chemical reactions.
+              </div>
+
+              <div class="formula-box">
+                <div class="formula-display">Mass Number (A) = Protons + Neutrons</div>
+                <div class="formula-desc">Atomic Number (Z) = Number of Protons</div>
+              </div>
+
+              <p>
+                <strong>Real-World Example:</strong> Gold (Au) and Lead (Pb) look and feel completely different simply because gold has 79 protons while lead has 82!
+              </p>
+            </article>
+
+            <!-- Lesson 2: Chemical Bonding -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Molecular Chemistry</span>
+                <span class="card-tag">Lesson 2</span>
+              </div>
+              <h3>Ionic vs Covalent Bonds</h3>
+              <p>
+                Atoms bond with each other to complete their outer valence shell and achieve electronic stability (The Octet Rule).
+              </p>
+
+              <div class="callout-box">
+                <strong>Ionic Bonding:</strong> One atom donates electrons to another (e.g. Sodium + Chlorine = Table Salt, NaCl).<br><br>
+                <strong>Covalent Bonding:</strong> Atoms share electron pairs equally or unequally (e.g. Hydrogen + Oxygen = Water, H₂O).
+              </div>
+
+              <p>
+                <strong>Real-World Example:</strong> Diamonds and graphite in pencils are both made entirely of pure carbon! The difference is graphite shares flat sheets of bonds while diamond forms a rigid 3D lattice.
+              </p>
+            </article>
+
+            <!-- Lesson 3: Acids, Bases & pH -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Solution Chemistry</span>
+                <span class="card-tag">Lesson 3</span>
+              </div>
+              <h3>The pH Scale: Acids and Bases</h3>
+              <p>
+                The pH scale measures how acidic or basic a substance is, spanning on a logarithmic scale from 0 to 14.
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">pH = -log₁₀[H⁺]</div>
+                <div class="formula-desc">Concentration of Hydrogen ions in moles per liter</div>
+              </div>
+
+              <div class="callout-box">
+                <strong>pH 0 to 6.9:</strong> Acidic (Lemon juice ~2, Coffee ~5)<br>
+                <strong>pH 7.0:</strong> Pure Neutral (Pure Water)<br>
+                <strong>pH 7.1 to 14:</strong> Basic / Alkaline (Baking soda ~9, Bleach ~13)
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 3: BIOLOGY
+             ========================================== -->
+        <div class="tab-pane" id="biology" role="tabpanel">
+          <div class="lesson-grid">
+            
+            <!-- Lesson 1: The Living Cell -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Cytology</span>
+                <span class="card-tag">Lesson 1</span>
+              </div>
+              <h3>The Cell: Engine of Life</h3>
+              <p>
+                The cell is the basic structural, functional, and biological unit of all known organisms. All living organisms are made of one or more cells.
+              </p>
+
+              <div class="callout-box">
+                <strong>Nucleus:</strong> Contains the organism's hereditary DNA code.<br>
+                <strong>Mitochondria:</strong> Produces energy (ATP) through cellular respiration.<br>
+                <strong>Ribosomes:</strong> Protein synthesis factories.<br>
+                <strong>Cell Membrane:</strong> Semi-permeable shield controlling what enters.
+              </div>
+
+              <p>
+                <strong>Real-World Example:</strong> Muscle cells contain thousands of mitochondria because your muscles require enormous bursts of ATP energy during exercise!
+              </p>
+            </article>
+
+            <!-- Lesson 2: Photosynthesis -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Plant Physiology</span>
+                <span class="card-tag">Lesson 2</span>
+              </div>
+              <h3>Photosynthesis & Solar Power</h3>
+              <p>
+                Plants, algae, and cyanobacteria convert light energy into chemical energy stored in glucose sugar bonds, generating the oxygen we breathe.
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">6CO₂ + 6H₂O + Sunlight → C₆H₁₂O₆ + 6O₂</div>
+                <div class="formula-desc">Carbon Dioxide + Water + Light → Glucose + Oxygen</div>
+              </div>
+
+              <p>
+                <strong>Real-World Example:</strong> Every single molecule of oxygen in Earth's atmosphere was produced by living photosynthetic organisms over billions of years.
+              </p>
+            </article>
+
+            <!-- Lesson 3: Genetics & DNA -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Molecular Genetics</span>
+                <span class="card-tag">Lesson 3</span>
+              </div>
+              <h3>DNA & The Code of Heredity</h3>
+              <p>
+                Deoxyribonucleic acid (DNA) is a double-stranded helix molecule encoding instructions used in the growth, development, and reproduction of all organisms.
+              </p>
+
+              <div class="callout-box">
+                <strong>The 4 Nucleotide Bases:</strong><br>
+                • <strong>Adenine (A)</strong> pairs with <strong>Thymine (T)</strong><br>
+                • <strong>Cytosine (C)</strong> pairs with <strong>Guanine (G)</strong>
+              </div>
+
+              <p>
+                <strong>Real-World Example:</strong> If unraveled, the DNA strands inside a single microscopic human cell would measure over 2 meters in length!
+              </p>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+        </a>
+        <p class="footer-tagline">
+          Empowering curious minds to explore science, math, coding, and technology.
+        </p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#subjects">All Realms</a></li>
+          <li><a href="quiz.html">Quiz Arena</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Realms</h4>
+        <ul>
+          <li><a href="science.html">Science Lab</a></li>
+          <li><a href="maths.html">Maths Zone</a></li>
+          <li><a href="coding.html">Coding Academy</a></li>
+          <li><a href="ai.html">AI & Technology</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 LearnVerse. Phase 2 Release.</p>
+        <p class="footer-credit">Built with 💜 and 🩵 for future builders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

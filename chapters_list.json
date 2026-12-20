@@ -1,0 +1,978 @@
+[
+  {
+    "class": 1,
+    "subjectId": "c1-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Finding the Furry Cat (Spatial Shapes & Orientations)",
+    "overview": "Explore shapes, near/far, inside/outside through friendly animal adventures."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "What is Heavy? What is Light?",
+    "overview": "Learning weights of everyday toys, fruits, and objects."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Counting from 1 to 9 (Fun with Numbers)",
+    "overview": "Foundational single-digit counting with finger counting and rhyme games."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-math",
+    "subjectName": "Mathematics",
+    "num": 4,
+    "title": "Making 10 (Intro to Tens & Addition)",
+    "overview": "Combining items to form groups of ten."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-eng",
+    "subjectName": "English",
+    "num": 1,
+    "title": "Unit 1: My Family and Me",
+    "overview": "Rhymes, self-introduction, and describing family members."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-eng",
+    "subjectName": "English",
+    "num": 2,
+    "title": "Unit 2: Life Around Us (Animals & Plants)",
+    "overview": "Exploring pets, birds, garden plants, and sounds of animals."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-eng",
+    "subjectName": "English",
+    "num": 3,
+    "title": "Unit 3: Food and Fun",
+    "overview": "Healthy eating habits, fruits, vegetables, and play activities."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-hin",
+    "subjectName": "Hindi",
+    "num": 1,
+    "title": "इकाई 1: परिवार और मित्र (Swar & Vyanjan)",
+    "overview": "स्वर और व्यंजन की पहचान, सरल बालगीत और चित्रकथाएँ।"
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-hin",
+    "subjectName": "Hindi",
+    "num": 2,
+    "title": "इकाई 2: जीव-जंतु और प्रकृति",
+    "overview": "पशु-पक्षियों के नाम, रंग और उनकी बोलियाँ।"
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "A Day at the Beach (Shapes & Spatial Reasoning)",
+    "overview": "Identifying 2D and 3D shapes."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Shapes Around Us (Rolling & Sliding)",
+    "overview": "Understanding rolling vs sliding solids."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Fun with Tens & Ones (Numbers up to 99)",
+    "overview": "Place value breakdown."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-math",
+    "subjectName": "Mathematics",
+    "num": 4,
+    "title": "How Much Can We Carry? (Addition & Subtraction)",
+    "overview": "Mental addition and subtraction stories."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-eng",
+    "subjectName": "English",
+    "num": 1,
+    "title": "Unit 1: Welcome to School (Poems & Vocabulary)",
+    "overview": "School routines and making friends."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-eng",
+    "subjectName": "English",
+    "num": 2,
+    "title": "Unit 2: Picture Reading & Sentence Making",
+    "overview": "Forming simple sentences using is, am, are."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-hin",
+    "subjectName": "Hindi",
+    "num": 1,
+    "title": "इकाई 1: हमारा विद्यालय और खेल",
+    "overview": "मात्राओं का अभ्यास और छोटी कहानियाँ।"
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Where to Look From (Top, Front & Side Views)",
+    "overview": "Perspective drawing and symmetry."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Fun with Numbers (3-Digit Place Values)",
+    "overview": "Hundreds, tens, and ones up to 999."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Give and Take (Addition & Subtraction Strategies)",
+    "overview": "Column addition and word problems."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-math",
+    "subjectName": "Mathematics",
+    "num": 4,
+    "title": "Shapes and Designs (Edges, Corners & Tiles)",
+    "overview": "Tessellations and geometric tangrams."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 1,
+    "title": "Poonam's Day Out (Animal Diversity)",
+    "overview": "Animals that crawl, fly, swim, and walk."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 2,
+    "title": "The Plant Fairy (Leaves, Trunks & Trees)",
+    "overview": "Plant anatomy and leaf varieties."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 3,
+    "title": "Water O' Water! (Sources & Conservation)",
+    "overview": "Rivers, lakes, rain, and water saving habits."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-eng",
+    "subjectName": "English",
+    "num": 1,
+    "title": "Good Morning & The Magic Garden",
+    "overview": "Poetry appreciation and vocabulary building."
+  },
+  {
+    "class": 4,
+    "subjectId": "c4-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Building with Bricks (Brick Patterns & Arch Geometry)",
+    "overview": "3D geometry of bricks."
+  },
+  {
+    "class": 4,
+    "subjectId": "c4-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Long and Short (Metric Measurements)",
+    "overview": "Meters, centimeters, and kilometers."
+  },
+  {
+    "class": 4,
+    "subjectId": "c4-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Tick-Tick-Tick (Clocks, Calendars & Timelines)",
+    "overview": "24-hour clocks, elapsed time, and dates."
+  },
+  {
+    "class": 4,
+    "subjectId": "c4-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 1,
+    "title": "Going to School (Modes of Travel Across India)",
+    "overview": "Bamboo bridges, vallam boats, camel carts."
+  },
+  {
+    "class": 4,
+    "subjectId": "c4-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 2,
+    "title": "Ear to Ear (Animal Ears & Body Coverings)",
+    "overview": "Mammals vs egg-laying animals."
+  },
+  {
+    "class": 5,
+    "subjectId": "c5-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "The Fish Tale (Large Numbers, Speed & Distance)",
+    "overview": "Lakhs, crores, boats, and speed calculations."
+  },
+  {
+    "class": 5,
+    "subjectId": "c5-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Shapes and Angles (Acute, Right, Obtuse)",
+    "overview": "Degrees, clock angles, and polygons."
+  },
+  {
+    "class": 5,
+    "subjectId": "c5-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Parts and Wholes (Fractions & Decimals)",
+    "overview": "Equivalent fractions and representations."
+  },
+  {
+    "class": 5,
+    "subjectId": "c5-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 1,
+    "title": "Super Senses (How Animals See, Hear & Smell)",
+    "overview": "Eagle vision, ant trails, dog sense of smell."
+  },
+  {
+    "class": 5,
+    "subjectId": "c5-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 2,
+    "title": "Every Drop Counts (Bawris, Stepwells & Conservation)",
+    "overview": "Traditional water harvesting across Rajasthan."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 1,
+    "title": "Components of Food",
+    "overview": "Nutrients, balanced diet, and deficiency diseases."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 2,
+    "title": "Sorting Materials into Groups",
+    "overview": "Lustre, hardness, solubility, transparency, and density."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 3,
+    "title": "Getting to Know Plants",
+    "overview": "Herbs, shrubs, trees, leaf venation, root systems, and flowers."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 4,
+    "title": "Body Movements",
+    "overview": "Human skeleton, joints, cartilage, and animal locomotion."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 5,
+    "title": "Motion and Measurement of Distances",
+    "overview": "SI units of measurement, types of motion (rectilinear, circular, periodic)."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 6,
+    "title": "Light, Shadows and Reflections",
+    "overview": "Luminous vs non-luminous objects, rectilinear propagation, shadow formation."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 7,
+    "title": "Electricity and Circuits",
+    "overview": "Electric cells, open and closed circuits, conductors, and insulators."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Knowing Our Numbers",
+    "overview": "Place values, estimation, large numbers, and Roman numerals."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Whole Numbers & Integers",
+    "overview": "Number lines, negative numbers, and integers."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Fractions and Decimals",
+    "overview": "Proper, improper, mixed fractions and conversions."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-math",
+    "subjectName": "Mathematics",
+    "num": 4,
+    "title": "Introduction to Algebra",
+    "overview": "Variables, constants, expressions, and linear equations."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sst",
+    "subjectName": "Social Science",
+    "num": 1,
+    "title": "What, Where, How and When? (History)",
+    "overview": "Archaeological sources, manuscripts, and river valley civilizations."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sst",
+    "subjectName": "Social Science",
+    "num": 2,
+    "title": "The Earth in the Solar System (Geography)",
+    "overview": "Planets, asteroids, constellations, and the Moon."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-sci",
+    "subjectName": "Science",
+    "num": 1,
+    "title": "Nutrition in Plants",
+    "overview": "Autotrophic vs heterotrophic, photosynthesis, stomata."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-sci",
+    "subjectName": "Science",
+    "num": 2,
+    "title": "Nutrition in Animals",
+    "overview": "Human digestive system, organs, enzymes, and assimilation."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-sci",
+    "subjectName": "Science",
+    "num": 3,
+    "title": "Heat & Temperature",
+    "overview": "Conduction, convection, radiation, and clinical thermometers."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-sci",
+    "subjectName": "Science",
+    "num": 4,
+    "title": "Acids, Bases and Salts",
+    "overview": "Litmus indicators, neutralization, and pH concepts."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-sci",
+    "subjectName": "Science",
+    "num": 5,
+    "title": "Electric Current and its Effects",
+    "overview": "Heating effects, electromagnets, and circuit diagrams."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Integers & Operations",
+    "overview": "Properties of addition, multiplication of positive and negative integers."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Simple Linear Equations",
+    "overview": "Setting up equations and balancing transpositions."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "The Triangle and its Properties",
+    "overview": "Angle sum property, exterior angle theorem, and Pythagoras theorem."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-sci",
+    "subjectName": "Science",
+    "num": 1,
+    "title": "Crop Production and Management",
+    "overview": "Kharif and Rabi crops, ploughing, irrigation, and harvesting."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-sci",
+    "subjectName": "Science",
+    "num": 2,
+    "title": "Microorganisms: Friend and Foe",
+    "overview": "Bacteria, fungi, viruses, antibiotic discovery, and food preservation."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-sci",
+    "subjectName": "Science",
+    "num": 3,
+    "title": "Coal and Petroleum",
+    "overview": "Fossil fuels, carbonisation, fractional distillation, and conservation."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-sci",
+    "subjectName": "Science",
+    "num": 4,
+    "title": "Force and Pressure",
+    "overview": "Contact vs non-contact forces, atmospheric pressure."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-sci",
+    "subjectName": "Science",
+    "num": 5,
+    "title": "Light & The Human Eye",
+    "overview": "Laws of reflection, cornea, retina, rods and cones."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Rational Numbers",
+    "overview": "Closure, commutativity, associativity, and density property."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Linear Equations in One Variable",
+    "overview": "Solving algebraic equations with variables on both sides."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Squares and Square Roots",
+    "overview": "Prime factorisation, division method, Pythagorean triplets."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 1,
+    "title": "Matter in Our Surroundings",
+    "overview": "Solid, liquid, gas, sublimation, latent heat, and evaporation factors."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 2,
+    "title": "Is Matter Around Us Pure?",
+    "overview": "Solutions, suspensions, colloids, Tyndall effect, and chemical changes."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 3,
+    "title": "Atoms and Molecules",
+    "overview": "Laws of chemical combination, Dalton's theory, atomic mass, and chemical formulae."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 4,
+    "title": "Structure of the Atom",
+    "overview": "Thomson, Rutherford, Bohr atomic models, valency, isotopes, and isobars."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 5,
+    "title": "The Fundamental Unit of Life (Cell)",
+    "overview": "Plasma membrane, osmosis, nucleus, mitochondria, plastids, and endoplasmic reticulum."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 6,
+    "title": "Tissues (Plant & Animal)",
+    "overview": "Meristematic, parenchyma, collenchyma, sclerenchyma, xylem, phloem, muscle, and nerve tissue."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 7,
+    "title": "Motion",
+    "overview": "Distance, displacement, velocity, acceleration, and equations of uniformly accelerated motion."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 8,
+    "title": "Force and Laws of Motion",
+    "overview": "Inertia, momentum, Newton's 1st, 2nd, and 3rd laws of motion."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 9,
+    "title": "Gravitation",
+    "overview": "Universal law of gravitation, free fall, acceleration due to gravity (g), mass vs weight, thrust & pressure."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 10,
+    "title": "Work and Energy",
+    "overview": "Scientific concept of work, kinetic energy (½mv²), potential energy (mgh), and conservation of energy."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 11,
+    "title": "Sound",
+    "overview": "Production, longitudinal waves, frequency, wavelength, speed, reflection, echo, and human ear anatomy."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 12,
+    "title": "Improvement in Food Resources",
+    "overview": "Crop variety improvement, manures, fertilizers, organic farming, animal husbandry, and aquaculture."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 1,
+    "title": "Number Systems",
+    "overview": "Irrational numbers, real numbers, representation on number line, laws of exponents."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 2,
+    "title": "Polynomials",
+    "overview": "Zeroes of a polynomial, remainder theorem, factor theorem, algebraic identities."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 3,
+    "title": "Coordinate Geometry",
+    "overview": "Cartesian plane, abscissa (x), ordinate (y), quadrants."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 4,
+    "title": "Linear Equations in Two Variables",
+    "overview": "ax + by + c = 0, graph of linear equation, infinitely many solutions."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 5,
+    "title": "Lines and Angles",
+    "overview": "Adjacent angles, vertically opposite angles, transversal lines, interior alternate angles."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 6,
+    "title": "Triangles (Congruence Criteria)",
+    "overview": "SAS, ASA, AAS, SSS, RHS congruence criteria and triangle inequalities."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 7,
+    "title": "Quadrilaterals",
+    "overview": "Angle sum property of quadrilateral (360°), properties of parallelograms."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 8,
+    "title": "Circles",
+    "overview": "Chords, perpendicular from center, equal chords, angles subtended by arcs."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 9,
+    "title": "Heron's Formula",
+    "overview": "Area of triangle using side lengths: Area = √[s(s-a)(s-b)(s-c)]."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 10,
+    "title": "Surface Areas and Volumes",
+    "overview": "Surface areas and volumes of spheres, hemispheres, and right circular cones."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 11,
+    "title": "Statistics",
+    "overview": "Graphical representation: Bar graphs, Histograms, Frequency Polygons."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 1,
+    "title": "Chemical Reactions and Equations",
+    "overview": "Balancing equations, combination, decomposition, displacement, double displacement, redox, and corrosion."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 2,
+    "title": "Acids, Bases and Salts",
+    "overview": "pH scale, neutralization, chlor-alkali process, bleaching powder, baking soda, washing soda, and Plaster of Paris."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 3,
+    "title": "Metals and Non-Metals",
+    "overview": "Physical and chemical properties, reactivity series, ionic bonding, metallurgy, and alloys."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 4,
+    "title": "Carbon and its Compounds",
+    "overview": "Covalent bonding, versatile nature of carbon (catenation, tetravalency), homologous series, functional groups, and soaps/detergents."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 5,
+    "title": "Life Processes",
+    "overview": "Autotrophic & heterotrophic nutrition, human respiration (aerobic vs anaerobic), double circulation, and nephron excretion."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 6,
+    "title": "Control and Coordination",
+    "overview": "Neuron anatomy, reflex arc, human brain (forebrain, midbrain, hindbrain), plant tropisms, and endocrine hormones."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 7,
+    "title": "How do Organisms Reproduce?",
+    "overview": "Asexual reproduction (fission, budding, regeneration, spore formation), sexual reproduction in flowering plants, and human reproductive system."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 8,
+    "title": "Heredity",
+    "overview": "Mendelian genetics (monohybrid 3:1 ratio, dihybrid 9:3:3:1 ratio), dominant vs recessive alleles, sex determination in humans (XX / XY)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 9,
+    "title": "Light – Reflection and Refraction",
+    "overview": "Concave and convex mirrors, mirror formula, refractive index, Snell's law, lens formula, and power of a lens."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 10,
+    "title": "The Human Eye and the Colourful World",
+    "overview": "Myopia, hypermetropia, presbyopia correction, atmospheric refraction, advance sunrise, dispersion through prism, and Rayleigh scattering."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 11,
+    "title": "Electricity",
+    "overview": "Ohm's Law (V = IR), factors affecting resistance, resistivity (ρ), series and parallel resistor combinations, electric power (P = VI = I²R = V²/R)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 12,
+    "title": "Magnetic Effects of Electric Current",
+    "overview": "Magnetic field lines, right-hand thumb rule, solenoid, Fleming's left-hand rule, domestic electric circuits (live, neutral, earth wires)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 13,
+    "title": "Our Environment",
+    "overview": "Ecosystem, trophic levels, 10% energy transfer law, biomagnification, and ozone layer depletion (CFCs)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 1,
+    "title": "Real Numbers",
+    "overview": "Fundamental Theorem of Arithmetic, proving irrationality of √2, √3, √5, decimal expansions."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 2,
+    "title": "Polynomials",
+    "overview": "Geometrical meaning of zeroes, relationship between zeroes and coefficients: α + β = -b/a, αβ = c/a."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 3,
+    "title": "Pair of Linear Equations in Two Variables",
+    "overview": "Graphical method, substitution method, elimination method, consistency conditions."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 4,
+    "title": "Quadratic Equations",
+    "overview": "Standard form ax² + bx + c = 0, factorisation, quadratic formula x = (-b ± √D) / 2a, nature of roots."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 5,
+    "title": "Arithmetic Progressions (AP)",
+    "overview": "nth term an = a + (n-1)d, sum of first n terms Sn = n/2 [2a + (n-1)d] = n/2 [a + l]."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 6,
+    "title": "Triangles",
+    "overview": "Basic Proportionality Theorem (Thales Theorem), converse of BPT, criteria for similarity (AAA, SSS, SAS)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 7,
+    "title": "Coordinate Geometry",
+    "overview": "Distance formula d = √[(x2-x1)² + (y2-y1)²], section formula P(x, y) = [(mx2+nx1)/(m+n), (my2+ny1)/(m+n)]."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 8,
+    "title": "Introduction to Trigonometry",
+    "overview": "Trigonometric ratios of acute angles, values at 0°, 30°, 45°, 60°, 90°, identity sin²θ + cos²θ = 1."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 9,
+    "title": "Some Applications of Trigonometry",
+    "overview": "Heights and distances, angle of elevation, angle of depression, line of sight problems."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 10,
+    "title": "Circles",
+    "overview": "Tangent to a circle, tangent is perpendicular to radius at point of contact, lengths of tangents from external point are equal."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 11,
+    "title": "Areas Related to Circles",
+    "overview": "Area of sector of angle θ: (θ/360°) × πr², length of arc: (θ/360°) × 2πr, area of segment."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 12,
+    "title": "Surface Areas and Volumes",
+    "overview": "Surface areas and volumes of combinations of solids: cubes, cuboids, spheres, hemispheres, cylinders, cones."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 13,
+    "title": "Statistics",
+    "overview": "Mean of grouped data (Direct, Assumed Mean methods), Mode: l + [(f1-f0)/(2f1-f0-f2)] × h, Median."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 14,
+    "title": "Probability",
+    "overview": "Classical definition of probability P(E) = (Number of favorable outcomes) / (Total outcomes), 0 ≤ P(E) ≤ 1."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sst",
+    "subjectName": "Social Science (Code 087)",
+    "num": 1,
+    "title": "The Rise of Nationalism in Europe (History)",
+    "overview": "French revolution ideas, Frédéric Sorrieu's vision, Giuseppe Mazzini, unification of Germany and Italy."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sst",
+    "subjectName": "Social Science (Code 087)",
+    "num": 2,
+    "title": "Nationalism in India (History)",
+    "overview": "First World War impact, Satyagraha, Non-Cooperation Movement, Dandi March, Civil Disobedience."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sst",
+    "subjectName": "Social Science (Code 087)",
+    "num": 3,
+    "title": "Resources and Development (Geography)",
+    "overview": "Classification of resources, sustainable development, Agenda 21, soil erosion, and soil types of India."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sst",
+    "subjectName": "Social Science (Code 087)",
+    "num": 4,
+    "title": "Power Sharing (Political Science)",
+    "overview": "Case studies of Belgium and Sri Lanka, majoritarianism vs accommodation, forms of power sharing."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sst",
+    "subjectName": "Social Science (Code 087)",
+    "num": 5,
+    "title": "Development (Economics)",
+    "overview": "National income, per capita income, Human Development Index (HDI), sustainable growth."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-it",
+    "subjectName": "Information Technology (Code 402)",
+    "num": 1,
+    "title": "Digital Documentation (Advanced)",
+    "overview": "Styles, table of contents, mail merge, inserting images in LibreOffice Writer / Word."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-it",
+    "subjectName": "Information Technology (Code 402)",
+    "num": 2,
+    "title": "Electronic Spreadsheet (Advanced)",
+    "overview": "Consolidate data, subtotals, Goal Seek, Solver, scenarios, macros."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-it",
+    "subjectName": "Information Technology (Code 402)",
+    "num": 3,
+    "title": "Database Management System (DBMS)",
+    "overview": "RDBMS concepts, tables, primary keys, foreign keys, SQL queries (SELECT, INSERT, UPDATE, DELETE)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-it",
+    "subjectName": "Information Technology (Code 402)",
+    "num": 4,
+    "title": "Web Applications and Security",
+    "overview": "Network topologies, internet protocols, cybersecurity, strong passwords, ergonomics."
+  }
+]

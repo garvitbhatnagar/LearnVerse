@@ -1,0 +1,186 @@
+[
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 1,
+    "title": "Matter in Our Surroundings",
+    "overview": "Solid, liquid, gas, sublimation, latent heat, and evaporation factors."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 2,
+    "title": "Is Matter Around Us Pure?",
+    "overview": "Solutions, suspensions, colloids, Tyndall effect, and chemical changes."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 3,
+    "title": "Atoms and Molecules",
+    "overview": "Laws of chemical combination, Dalton's theory, atomic mass, and chemical formulae."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 4,
+    "title": "Structure of the Atom",
+    "overview": "Thomson, Rutherford, Bohr atomic models, valency, isotopes, and isobars."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 5,
+    "title": "The Fundamental Unit of Life (Cell)",
+    "overview": "Plasma membrane, osmosis, nucleus, mitochondria, plastids, and endoplasmic reticulum."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 6,
+    "title": "Tissues (Plant & Animal)",
+    "overview": "Meristematic, parenchyma, collenchyma, sclerenchyma, xylem, phloem, muscle, and nerve tissue."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 7,
+    "title": "Motion",
+    "overview": "Distance, displacement, velocity, acceleration, and equations of uniformly accelerated motion."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 8,
+    "title": "Force and Laws of Motion",
+    "overview": "Inertia, momentum, Newton's 1st, 2nd, and 3rd laws of motion."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 9,
+    "title": "Gravitation",
+    "overview": "Universal law of gravitation, free fall, acceleration due to gravity (g), mass vs weight, thrust & pressure."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 10,
+    "title": "Work and Energy",
+    "overview": "Scientific concept of work, kinetic energy (½mv²), potential energy (mgh), and conservation of energy."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 11,
+    "title": "Sound",
+    "overview": "Production, longitudinal waves, frequency, wavelength, speed, reflection, echo, and human ear anatomy."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 12,
+    "title": "Improvement in Food Resources",
+    "overview": "Crop variety improvement, manures, fertilizers, organic farming, animal husbandry, and aquaculture."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 1,
+    "title": "Number Systems",
+    "overview": "Irrational numbers, real numbers, representation on number line, laws of exponents."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 2,
+    "title": "Polynomials",
+    "overview": "Zeroes of a polynomial, remainder theorem, factor theorem, algebraic identities."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 3,
+    "title": "Coordinate Geometry",
+    "overview": "Cartesian plane, abscissa (x), ordinate (y), quadrants."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 4,
+    "title": "Linear Equations in Two Variables",
+    "overview": "ax + by + c = 0, graph of linear equation, infinitely many solutions."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 5,
+    "title": "Lines and Angles",
+    "overview": "Adjacent angles, vertically opposite angles, transversal lines, interior alternate angles."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 6,
+    "title": "Triangles (Congruence Criteria)",
+    "overview": "SAS, ASA, AAS, SSS, RHS congruence criteria and triangle inequalities."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 7,
+    "title": "Quadrilaterals",
+    "overview": "Angle sum property of quadrilateral (360°), properties of parallelograms."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 8,
+    "title": "Circles",
+    "overview": "Chords, perpendicular from center, equal chords, angles subtended by arcs."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 9,
+    "title": "Heron's Formula",
+    "overview": "Area of triangle using side lengths: Area = √[s(s-a)(s-b)(s-c)]."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 10,
+    "title": "Surface Areas and Volumes",
+    "overview": "Surface areas and volumes of spheres, hemispheres, and right circular cones."
+  },
+  {
+    "class": 9,
+    "subjectId": "c9-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 11,
+    "title": "Statistics",
+    "overview": "Graphical representation: Bar graphs, Histograms, Frequency Polygons."
+  }
+]

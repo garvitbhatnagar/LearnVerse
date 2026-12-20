@@ -1,0 +1,218 @@
+[
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 1,
+    "title": "Chemical Reactions and Equations",
+    "overview": "Balancing equations, combination, decomposition, displacement, double displacement, redox, and corrosion."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 2,
+    "title": "Acids, Bases and Salts",
+    "overview": "pH scale, neutralization, chlor-alkali process, bleaching powder, baking soda, washing soda, and Plaster of Paris."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 3,
+    "title": "Metals and Non-Metals",
+    "overview": "Physical and chemical properties, reactivity series, ionic bonding, metallurgy, and alloys."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 4,
+    "title": "Carbon and its Compounds",
+    "overview": "Covalent bonding, versatile nature of carbon (catenation, tetravalency), homologous series, functional groups, and soaps/detergents."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 5,
+    "title": "Life Processes",
+    "overview": "Autotrophic & heterotrophic nutrition, human respiration (aerobic vs anaerobic), double circulation, and nephron excretion."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 6,
+    "title": "Control and Coordination",
+    "overview": "Neuron anatomy, reflex arc, human brain (forebrain, midbrain, hindbrain), plant tropisms, and endocrine hormones."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 7,
+    "title": "How do Organisms Reproduce?",
+    "overview": "Asexual reproduction (fission, budding, regeneration, spore formation), sexual reproduction in flowering plants, and human reproductive system."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 8,
+    "title": "Heredity",
+    "overview": "Mendelian genetics (monohybrid 3:1 ratio, dihybrid 9:3:3:1 ratio), dominant vs recessive alleles, sex determination in humans (XX / XY)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 9,
+    "title": "Light – Reflection and Refraction",
+    "overview": "Concave and convex mirrors, mirror formula, refractive index, Snell's law, lens formula, and power of a lens."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 10,
+    "title": "The Human Eye and the Colourful World",
+    "overview": "Myopia, hypermetropia, presbyopia correction, atmospheric refraction, advance sunrise, dispersion through prism, and Rayleigh scattering."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 11,
+    "title": "Electricity",
+    "overview": "Ohm's Law (V = IR), factors affecting resistance, resistivity (ρ), series and parallel resistor combinations, electric power (P = VI = I²R = V²/R)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 12,
+    "title": "Magnetic Effects of Electric Current",
+    "overview": "Magnetic field lines, right-hand thumb rule, solenoid, Fleming's left-hand rule, domestic electric circuits (live, neutral, earth wires)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sci",
+    "subjectName": "Science (Code 086)",
+    "num": 13,
+    "title": "Our Environment",
+    "overview": "Ecosystem, trophic levels, 10% energy transfer law, biomagnification, and ozone layer depletion (CFCs)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 1,
+    "title": "Real Numbers",
+    "overview": "Fundamental Theorem of Arithmetic, proving irrationality of √2, √3, √5, decimal expansions."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 2,
+    "title": "Polynomials",
+    "overview": "Geometrical meaning of zeroes, relationship between zeroes and coefficients: α + β = -b/a, αβ = c/a."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 3,
+    "title": "Pair of Linear Equations in Two Variables",
+    "overview": "Graphical method, substitution method, elimination method, consistency conditions."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 4,
+    "title": "Quadratic Equations",
+    "overview": "Standard form ax² + bx + c = 0, factorisation, quadratic formula x = (-b ± √D) / 2a, nature of roots."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 5,
+    "title": "Arithmetic Progressions (AP)",
+    "overview": "nth term an = a + (n-1)d, sum of first n terms Sn = n/2 [2a + (n-1)d] = n/2 [a + l]."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 6,
+    "title": "Triangles",
+    "overview": "Basic Proportionality Theorem (Thales Theorem), converse of BPT, criteria for similarity (AAA, SSS, SAS)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 7,
+    "title": "Coordinate Geometry",
+    "overview": "Distance formula d = √[(x2-x1)² + (y2-y1)²], section formula P(x, y) = [(mx2+nx1)/(m+n), (my2+ny1)/(m+n)]."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 8,
+    "title": "Introduction to Trigonometry",
+    "overview": "Trigonometric ratios of acute angles, values at 0°, 30°, 45°, 60°, 90°, identity sin²θ + cos²θ = 1."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 9,
+    "title": "Some Applications of Trigonometry",
+    "overview": "Heights and distances, angle of elevation, angle of depression, line of sight problems."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 10,
+    "title": "Circles",
+    "overview": "Tangent to a circle, tangent is perpendicular to radius at point of contact, lengths of tangents from external point are equal."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 11,
+    "title": "Areas Related to Circles",
+    "overview": "Area of sector of angle θ: (θ/360°) × πr², length of arc: (θ/360°) × 2πr, area of segment."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 12,
+    "title": "Surface Areas and Volumes",
+    "overview": "Surface areas and volumes of combinations of solids: cubes, cuboids, spheres, hemispheres, cylinders, cones."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 13,
+    "title": "Statistics",
+    "overview": "Mean of grouped data (Direct, Assumed Mean methods), Mode: l + [(f1-f0)/(2f1-f0-f2)] × h, Median."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-math",
+    "subjectName": "Mathematics (Code 041)",
+    "num": 14,
+    "title": "Probability",
+    "overview": "Classical definition of probability P(E) = (Number of favorable outcomes) / (Total outcomes), 0 ≤ P(E) ≤ 1."
+  }
+]

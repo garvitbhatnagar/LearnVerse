@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnVerse — Explore. Learn. Grow.</title>
+  <!-- Google Fonts for modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background Decorative Glowing Orbs -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+  <div class="ambient-glow glow-3" aria-hidden="true"></div>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="#hero" class="brand-logo" aria-label="LearnVerse Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="url(#logo-grad)" stroke-width="2.5" />
+            <path d="M10 16L15 21L22 11" stroke="url(#logo-grad)" stroke-width="2.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <circle cx="16" cy="16" r="4" fill="#06b6d4" />
+            <defs>
+              <linearGradient id="logo-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="cbse.html" class="nav-link" style="color: var(--accent-cyan-light); font-weight: 700;">CBSE 1–10
+              🎓</a></li>
+          <li><a href="#subjects" class="nav-link">Realms</a></li>
+          <li><a href="playground.html" class="nav-link">Playground</a></li>
+          <li><a href="assistant.html" class="nav-link">AI Assistant</a></li>
+          <li><a href="dashboard.html" class="nav-link">My Dashboard</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="dashboard.html" class="btn btn-outline nav-cta">XP Tracker</a>
+        </div>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO / WELCOME SECTION
+       ============================================================ -->
+  <main>
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <!-- Floating Badge -->
+        <div class="badge-pill hero-badge">
+          <span class="badge-dot"></span>
+          <span>Next-Generation Knowledge Universe</span>
+        </div>
+
+        <!-- Main Headline -->
+        <h1 class="hero-title">
+          Explore. <span class="gradient-text-purple">Learn.</span> <span class="gradient-text-cyan">Grow.</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="hero-subtitle">
+          Step inside LearnVerse — an interactive galaxy built for curious minds.
+          Master science, code real projects, solve mathematical mysteries, and unlock
+          the technologies shaping our future.
+        </p>
+
+        <!-- Call to Action Buttons -->
+        <div class="hero-buttons">
+          <a href="cbse.html" class="btn btn-primary">
+            <span>CBSE Classes 1–10 🎒</span>
+          </a>
+          <a href="#subjects" class="btn btn-secondary">
+            <span>Explore Realms 🚀</span>
+          </a>
+          <a href="#daily" class="btn btn-outline">
+            <span>Daily Capsule 💡</span>
+          </a>
+        </div>
+
+        <!-- Key Highlights Row -->
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-number">6</span>
+            <span class="stat-label">Core Realms</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-card">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Free & Interactive</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-card">
+            <span class="stat-number">Daily</span>
+            <span class="stat-label">Bite-sized Quests</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SUBJECTS SECTION (6 Cards)
+         ============================================================ -->
+    <section class="subjects-section" id="subjects">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <div class="badge-pill">
+            <span>Curated Learning Portals</span>
+          </div>
+          <h2 class="section-title">
+            Choose Your <span class="gradient-text-cyan">Learning Realm</span>
+          </h2>
+          <p class="section-subtitle">
+            Every journey begins with a spark. Pick a realm below and start mastering concepts with fun, interactive
+            visuals.
+          </p>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="cards-grid">
+
+          <!-- Card 1: Science Lab -->
+          <article class="realm-card card-cyan" data-realm="Science Lab" data-href="science.html">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="realm-icon">🔬</div>
+              <span class="card-tag">Discovery</span>
+            </div>
+            <h3 class="card-title">Science Lab</h3>
+            <p class="card-desc">
+              Dive into the wonders of physics, chemistry, and biology. Experience how the universe operates through
+              visual models and experiments.
+            </p>
+            <div class="card-footer">
+              <span class="card-topic-count">14 Modules</span>
+              <a href="science.html" class="card-action-btn" aria-label="Enter Science Lab">
+                <span>Enter Lab</span>
+                <span class="arrow-icon">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2: Maths Zone -->
+          <article class="realm-card card-purple" data-realm="Maths Zone" data-href="maths.html">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="realm-icon">📐</div>
+              <span class="card-tag">Logic & Geometry</span>
+            </div>
+            <h3 class="card-title">Maths Zone</h3>
+            <p class="card-desc">
+              Transform formulas into intuition. Master algebra, geometry, calculus, and visual problem-solving with
+              interactive basic calculators.
+            </p>
+            <div class="card-footer">
+              <span class="card-topic-count">18 Modules</span>
+              <a href="maths.html" class="card-action-btn" aria-label="Enter Maths Zone">
+                <span>Enter Zone</span>
+                <span class="arrow-icon">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3: Coding Academy -->
+          <article class="realm-card card-cyan" data-realm="Coding Academy" data-href="coding.html">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="realm-icon">💻</div>
+              <span class="card-tag">Build Software</span>
+            </div>
+            <h3 class="card-title">Coding Academy</h3>
+            <p class="card-desc">
+              Write real code right from day one. Master HTML, CSS, JavaScript, and Python with beginner lessons and
+              live code playgrounds.
+            </p>
+            <div class="card-footer">
+              <span class="card-topic-count">20 Modules</span>
+              <a href="coding.html" class="card-action-btn" aria-label="Enter Coding Academy">
+                <span>Start Coding</span>
+                <span class="arrow-icon">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4: AI & Technology -->
+          <article class="realm-card card-purple" data-realm="AI & Technology" data-href="ai.html">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="realm-icon">🤖</div>
+              <span class="card-tag">Next-Gen Future</span>
+            </div>
+            <h3 class="card-title">AI & Technology</h3>
+            <p class="card-desc">
+              Understand neural networks, machine learning, robotics, and computer fundamentals in clear, accessible
+              beginner lessons.
+            </p>
+            <div class="card-footer">
+              <span class="card-topic-count">12 Modules</span>
+              <a href="ai.html" class="card-action-btn" aria-label="Enter AI & Technology">
+                <span>Explore AI</span>
+                <span class="arrow-icon">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 5: GK Explorer -->
+          <article class="realm-card card-cyan" data-realm="GK Explorer" data-href="gk.html">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="realm-icon">🌍</div>
+              <span class="card-tag">World & History</span>
+            </div>
+            <h3 class="card-title">GK Explorer</h3>
+            <p class="card-desc">
+              Embark on expeditions across world geography, civilizations, scientific milestones, and mind-bending
+              trivia cards.
+            </p>
+            <div class="card-footer">
+              <span class="card-topic-count">16 Modules</span>
+              <a href="gk.html" class="card-action-btn" aria-label="Enter GK Explorer">
+                <span>Explore World</span>
+                <span class="arrow-icon">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 6: Quiz Arena -->
+          <article class="realm-card card-purple" data-realm="Quiz Arena" data-href="quiz.html">
+            <div class="card-glow"></div>
+            <div class="card-header">
+              <div class="realm-icon">🏆</div>
+              <span class="card-tag">Compete & Level Up</span>
+            </div>
+            <h3 class="card-title">Quiz Arena</h3>
+            <p class="card-desc">
+              Put your knowledge to the test! Multiple-choice questions, instant explanations, live scoring, and restart
+              challenges.
+            </p>
+            <div class="card-footer">
+              <span class="card-topic-count">50+ Challenges</span>
+              <a href="quiz.html" class="card-action-btn" aria-label="Enter Quiz Arena">
+                <span>Enter Arena</span>
+                <span class="arrow-icon">→</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         DAILY LEARNING SECTION (Interactive Capsule)
+         ============================================================ -->
+    <section class="daily-section" id="daily">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header">
+          <div class="badge-pill">
+            <span>Atomic Habits</span>
+          </div>
+          <h2 class="section-title">
+            Your Daily <span class="gradient-text-purple">Learning Capsule</span>
+          </h2>
+          <p class="section-subtitle">
+            Small daily habits compound into mastery. Here is your curated fact and quick challenge for today!
+          </p>
+        </div>
+
+        <!-- 3-Column Daily Grid -->
+        <div class="daily-grid" style="grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+
+          <!-- Daily Fact Card -->
+          <div class="daily-card daily-fact-card">
+            <div class="daily-card-top">
+              <span class="daily-pill">Fact of the Day 💡</span>
+              <span class="fact-category" id="factCategory">Space & Physics</span>
+            </div>
+            <blockquote class="fact-text" id="factText">
+              "A single day on Venus is longer than an entire Venusian year! Venus takes 243 Earth days to rotate once
+              on its axis, but only 225 Earth days to complete an orbit around the Sun."
+            </blockquote>
+            <div class="daily-card-bottom">
+              <span class="fact-counter" id="factCounter">Fact 1 of 5</span>
+              <button class="btn btn-outline btn-sm" id="nextFactBtn">
+                <span>New Fact</span>
+                <span class="btn-icon">🔄</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Daily Interactive Challenge Card -->
+          <div class="daily-card daily-quiz-card">
+            <div class="daily-card-top">
+              <span class="daily-pill">Quick Brain Teaser ⚡</span>
+              <span class="quiz-streak" id="teaserStreak">🔥 1 Day Streak</span>
+            </div>
+            <h4 class="quiz-question" id="quizQuestion">
+              Which celestial body has the strongest gravitational pull in our solar system?
+            </h4>
+
+            <div class="quiz-options" id="quizOptions">
+              <button class="quiz-option-btn" data-correct="false">A) Jupiter</button>
+              <button class="quiz-option-btn" data-correct="true">B) The Sun</button>
+              <button class="quiz-option-btn" data-correct="false">C) Earth's Moon</button>
+              <button class="quiz-option-btn" data-correct="false">D) Saturn</button>
+            </div>
+
+            <!-- Quiz Feedback message -->
+            <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
+          </div>
+
+          <!-- Feature 3: Daily Learning Tasks Checklist Card -->
+          <div class="daily-card daily-tasks-card">
+            <div class="daily-card-top">
+              <span class="daily-pill"
+                style="background: rgba(6, 182, 212, 0.15); color: #22d3ee; border-color: rgba(6, 182, 212, 0.3);">Daily
+                Quests 🎯</span>
+              <span class="quiz-streak" id="homeStreakDisplay">🔥 1 Day Streak</span>
+            </div>
+
+            <div style="margin-bottom: 1rem;">
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 0.4rem;">
+                <span style="color: var(--text-secondary);">Today's Completion:</span>
+                <strong style="color: var(--accent-cyan-light);" id="dailyPercentText">0%</strong>
+              </div>
+              <div class="quiz-progress-bar" style="margin-bottom: 0;">
+                <div class="quiz-progress-fill" id="dailyProgressFill" style="width: 0%;"></div>
+              </div>
+            </div>
+
+            <div class="daily-tasks-list" id="dailyTasksList">
+              <label class="task-checkbox-item">
+                <input type="checkbox" class="task-check" data-task="task-science">
+                <span class="task-custom-box"></span>
+                <span class="task-title">Read a Science or Math Lesson</span>
+              </label>
+
+              <label class="task-checkbox-item">
+                <input type="checkbox" class="task-check" data-task="task-quiz">
+                <span class="task-custom-box"></span>
+                <span class="task-title">Complete 1 Brain Teaser or Quiz</span>
+              </label>
+
+              <label class="task-checkbox-item">
+                <input type="checkbox" class="task-check" data-task="task-code">
+                <span class="task-custom-box"></span>
+                <span class="task-title">Run code in the Coding Playground</span>
+              </label>
+
+              <label class="task-checkbox-item">
+                <input type="checkbox" class="task-check" data-task="task-ai">
+                <span class="task-custom-box"></span>
+                <span class="task-title">Ask VerseBot AI a study question</span>
+              </label>
+            </div>
+
+            <div style="margin-top: 1rem; font-size: 0.8rem; color: var(--text-muted); text-align: right;">
+              Saved in browser storage • Streaks compound!
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHY LEARNVERSE (Features Section)
+         ============================================================ -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <div class="badge-pill">
+            <span>Built For Curious Minds</span>
+          </div>
+          <h2 class="section-title">
+            Why Learners Choose <span class="gradient-text-cyan">LearnVerse</span>
+          </h2>
+          <p class="section-subtitle">
+            Education should feel like an adventure, not a chore. Here is how we make learning addictive.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-item">
+            <div class="feature-icon-box">🎯</div>
+            <h3>Bite-Sized Lessons</h3>
+            <p>Master complex topics in 5-minute interactive sprints designed to respect your busy schedule.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon-box">⚡</div>
+            <h3>Hands-On Interactivity</h3>
+            <p>Don't just watch videos. Tweak parameters, run code simulations, and learn by active doing.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon-box">💎</div>
+            <h3>100% Free Forever</h3>
+            <p>Knowledge should be universal. Enjoy unrestricted access to our core libraries without hidden paywalls.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CALL TO ACTION BANNER
+         ============================================================ -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-content">
+            <h2 class="cta-title">Ready to Begin Your Learning Odyssey?</h2>
+            <p class="cta-text">Choose your realm, tackle daily challenges, and expand your horizons today.</p>
+            <div class="cta-actions">
+              <a href="#subjects" class="btn btn-primary btn-large">Start Exploring Now 🚀</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo">
+          <span class="logo-icon">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="14" stroke="url(#footer-logo-grad)" stroke-width="2.5" />
+              <path d="M10 16L15 21L22 11" stroke="url(#footer-logo-grad)" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <circle cx="16" cy="16" r="4" fill="#06b6d4" />
+              <defs>
+                <linearGradient id="footer-logo-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#8b5cf6" />
+                  <stop offset="1" stop-color="#06b6d4" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+        </a>
+        <p class="footer-tagline">
+          Empowering curious minds to explore science, math, coding, and technology through modern interactive
+          education.
+        </p>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#subjects">Learning Realms</a></li>
+          <li><a href="#daily">Daily Capsule</a></li>
+          <li><a href="#features">Features</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Learning Realms</h4>
+        <ul>
+          <li><a href="science.html">Science Lab</a></li>
+          <li><a href="maths.html">Maths Zone</a></li>
+          <li><a href="coding.html">Coding Academy</a></li>
+          <li><a href="ai.html">AI & Technology</a></li>
+          <li><a href="gk.html">GK Explorer</a></li>
+          <li><a href="quiz.html">Quiz Arena</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 LearnVerse. All rights reserved. Phase 1 Release.</p>
+        <p class="footer-credit">Built with 💜 and 🩵 for future builders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Notification Toast (for interactive feedback) -->
+  <div class="toast-notification" id="toastNotification" role="alert" aria-live="assertive">
+    <span class="toast-icon">✨</span>
+    <span class="toast-message" id="toastMessage">Welcome to LearnVerse!</span>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,274 @@
+[
+  {
+    "class": 1,
+    "subjectId": "c1-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Finding the Furry Cat (Spatial Shapes & Orientations)",
+    "overview": "Explore shapes, near/far, inside/outside through friendly animal adventures."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "What is Heavy? What is Light?",
+    "overview": "Learning weights of everyday toys, fruits, and objects."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Counting from 1 to 9 (Fun with Numbers)",
+    "overview": "Foundational single-digit counting with finger counting and rhyme games."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-math",
+    "subjectName": "Mathematics",
+    "num": 4,
+    "title": "Making 10 (Intro to Tens & Addition)",
+    "overview": "Combining items to form groups of ten."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-eng",
+    "subjectName": "English",
+    "num": 1,
+    "title": "Unit 1: My Family and Me",
+    "overview": "Rhymes, self-introduction, and describing family members."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-eng",
+    "subjectName": "English",
+    "num": 2,
+    "title": "Unit 2: Life Around Us (Animals & Plants)",
+    "overview": "Exploring pets, birds, garden plants, and sounds of animals."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-eng",
+    "subjectName": "English",
+    "num": 3,
+    "title": "Unit 3: Food and Fun",
+    "overview": "Healthy eating habits, fruits, vegetables, and play activities."
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-hin",
+    "subjectName": "Hindi",
+    "num": 1,
+    "title": "इकाई 1: परिवार और मित्र (Swar & Vyanjan)",
+    "overview": "स्वर और व्यंजन की पहचान, सरल बालगीत और चित्रकथाएँ।"
+  },
+  {
+    "class": 1,
+    "subjectId": "c1-hin",
+    "subjectName": "Hindi",
+    "num": 2,
+    "title": "इकाई 2: जीव-जंतु और प्रकृति",
+    "overview": "पशु-पक्षियों के नाम, रंग और उनकी बोलियाँ।"
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "A Day at the Beach (Shapes & Spatial Reasoning)",
+    "overview": "Identifying 2D and 3D shapes."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Shapes Around Us (Rolling & Sliding)",
+    "overview": "Understanding rolling vs sliding solids."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Fun with Tens & Ones (Numbers up to 99)",
+    "overview": "Place value breakdown."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-math",
+    "subjectName": "Mathematics",
+    "num": 4,
+    "title": "How Much Can We Carry? (Addition & Subtraction)",
+    "overview": "Mental addition and subtraction stories."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-eng",
+    "subjectName": "English",
+    "num": 1,
+    "title": "Unit 1: Welcome to School (Poems & Vocabulary)",
+    "overview": "School routines and making friends."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-eng",
+    "subjectName": "English",
+    "num": 2,
+    "title": "Unit 2: Picture Reading & Sentence Making",
+    "overview": "Forming simple sentences using is, am, are."
+  },
+  {
+    "class": 2,
+    "subjectId": "c2-hin",
+    "subjectName": "Hindi",
+    "num": 1,
+    "title": "इकाई 1: हमारा विद्यालय और खेल",
+    "overview": "मात्राओं का अभ्यास और छोटी कहानियाँ।"
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Where to Look From (Top, Front & Side Views)",
+    "overview": "Perspective drawing and symmetry."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Fun with Numbers (3-Digit Place Values)",
+    "overview": "Hundreds, tens, and ones up to 999."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Give and Take (Addition & Subtraction Strategies)",
+    "overview": "Column addition and word problems."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-math",
+    "subjectName": "Mathematics",
+    "num": 4,
+    "title": "Shapes and Designs (Edges, Corners & Tiles)",
+    "overview": "Tessellations and geometric tangrams."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 1,
+    "title": "Poonam's Day Out (Animal Diversity)",
+    "overview": "Animals that crawl, fly, swim, and walk."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 2,
+    "title": "The Plant Fairy (Leaves, Trunks & Trees)",
+    "overview": "Plant anatomy and leaf varieties."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 3,
+    "title": "Water O' Water! (Sources & Conservation)",
+    "overview": "Rivers, lakes, rain, and water saving habits."
+  },
+  {
+    "class": 3,
+    "subjectId": "c3-eng",
+    "subjectName": "English",
+    "num": 1,
+    "title": "Good Morning & The Magic Garden",
+    "overview": "Poetry appreciation and vocabulary building."
+  },
+  {
+    "class": 4,
+    "subjectId": "c4-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Building with Bricks (Brick Patterns & Arch Geometry)",
+    "overview": "3D geometry of bricks."
+  },
+  {
+    "class": 4,
+    "subjectId": "c4-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Long and Short (Metric Measurements)",
+    "overview": "Meters, centimeters, and kilometers."
+  },
+  {
+    "class": 4,
+    "subjectId": "c4-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Tick-Tick-Tick (Clocks, Calendars & Timelines)",
+    "overview": "24-hour clocks, elapsed time, and dates."
+  },
+  {
+    "class": 4,
+    "subjectId": "c4-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 1,
+    "title": "Going to School (Modes of Travel Across India)",
+    "overview": "Bamboo bridges, vallam boats, camel carts."
+  },
+  {
+    "class": 4,
+    "subjectId": "c4-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 2,
+    "title": "Ear to Ear (Animal Ears & Body Coverings)",
+    "overview": "Mammals vs egg-laying animals."
+  },
+  {
+    "class": 5,
+    "subjectId": "c5-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "The Fish Tale (Large Numbers, Speed & Distance)",
+    "overview": "Lakhs, crores, boats, and speed calculations."
+  },
+  {
+    "class": 5,
+    "subjectId": "c5-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Shapes and Angles (Acute, Right, Obtuse)",
+    "overview": "Degrees, clock angles, and polygons."
+  },
+  {
+    "class": 5,
+    "subjectId": "c5-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Parts and Wholes (Fractions & Decimals)",
+    "overview": "Equivalent fractions and representations."
+  },
+  {
+    "class": 5,
+    "subjectId": "c5-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 1,
+    "title": "Super Senses (How Animals See, Hear & Smell)",
+    "overview": "Eagle vision, ant trails, dog sense of smell."
+  },
+  {
+    "class": 5,
+    "subjectId": "c5-evs",
+    "subjectName": "Environmental Studies (EVS)",
+    "num": 2,
+    "title": "Every Drop Counts (Bawris, Stepwells & Conservation)",
+    "overview": "Traditional water harvesting across Rajasthan."
+  }
+]

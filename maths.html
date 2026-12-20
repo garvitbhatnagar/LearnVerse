@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maths Zone — LearnVerse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LearnVerse Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="url(#math-grad)" stroke-width="2.5" />
+            <path d="M10 16L15 21L22 11" stroke="url(#math-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="4" fill="#8b5cf6" />
+            <defs>
+              <linearGradient id="math-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="science.html" class="nav-link">Science Lab</a></li>
+          <li><a href="maths.html" class="nav-link active">Maths Zone</a></li>
+          <li><a href="coding.html" class="nav-link">Coding Academy</a></li>
+          <li><a href="ai.html" class="nav-link">AI & Tech</a></li>
+          <li><a href="gk.html" class="nav-link">GK Explorer</a></li>
+          <li><a href="quiz.html" class="nav-link">Quiz Arena</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="index.html#subjects" class="btn btn-outline nav-cta">All Realms</a>
+        </div>
+      </nav>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="realm-page-hero">
+      <div class="container">
+        <a href="index.html#subjects" class="back-link">
+          <span>← Back to Learning Realms</span>
+        </a>
+        <div class="badge-pill">
+          <span>📐 Visual Mathematics & Solvers</span>
+        </div>
+        <h1 class="realm-hero-title">
+          Master the <span class="gradient-text-purple">Maths Zone</span>
+        </h1>
+        <p class="realm-hero-desc">
+          Transform abstract formulas into intuitive visual concepts. Explore Algebra, Geometry, Trigonometry, and Statistics with step-by-step solved problems and interactive calculators.
+        </p>
+
+        <!-- Category Tabs -->
+        <div class="tabs-wrapper">
+          <div class="tabs-nav" role="tablist">
+            <button class="tab-btn active" data-tab="algebra" role="tab" aria-selected="true">
+              <span>🧮 Algebra</span>
+            </button>
+            <button class="tab-btn" data-tab="geometry" role="tab" aria-selected="false">
+              <span>📏 Geometry</span>
+            </button>
+            <button class="tab-btn" data-tab="trigonometry" role="tab" aria-selected="false">
+              <span>📐 Trigonometry</span>
+            </button>
+            <button class="tab-btn" data-tab="statistics" role="tab" aria-selected="false">
+              <span>📊 Statistics</span>
+            </button>
+            <button class="tab-btn" data-tab="calculators" role="tab" aria-selected="false">
+              <span>⚡ Interactive Calculators</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 1: ALGEBRA
+             ========================================== -->
+        <div class="tab-pane active" id="algebra" role="tabpanel">
+          <div class="lesson-grid">
+            
+            <!-- Lesson 1: Linear Equations -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Linear Algebra</span>
+                <span class="card-tag">Topic 1</span>
+              </div>
+              <h3>Linear Equations & Slope</h3>
+              <p>
+                A linear equation produces a straight line when graphed on a coordinate plane. The slope measures how steep the line is.
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">y = m·x + b</div>
+                <div class="formula-desc">m = Slope (rise over run) | b = y-intercept</div>
+              </div>
+
+              <div class="solved-example">
+                <div class="example-question">
+                  <strong>Example:</strong> Solve for x in: 3x + 9 = 24
+                </div>
+                <button class="solution-toggle" type="button">
+                  <span>Show Solved Steps</span> <span>▾</span>
+                </button>
+                <div class="solution-content">
+                  <div class="solution-step"><span class="step-num">Step 1:</span> Subtract 9 from both sides: 3x = 24 - 9 -> 3x = 15</div>
+                  <div class="solution-step"><span class="step-num">Step 2:</span> Divide both sides by 3: x = 15 / 3</div>
+                  <div class="solution-step"><span class="step-num">Result:</span> <strong>x = 5</strong></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Lesson 2: Quadratic Equations -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Polynomials</span>
+                <span class="card-tag">Topic 2</span>
+              </div>
+              <h3>The Quadratic Formula</h3>
+              <p>
+                Quadratic equations feature a variable raised to the second power ($x^2$), forming a smooth parabola curve.
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">x = (-b ± √(b² - 4ac)) / (2a)</div>
+                <div class="formula-desc">Where ax² + bx + c = 0 and Discriminant Δ = b² - 4ac</div>
+              </div>
+
+              <div class="solved-example">
+                <div class="example-question">
+                  <strong>Example:</strong> Solve: x² - 5x + 6 = 0
+                </div>
+                <button class="solution-toggle" type="button">
+                  <span>Show Solved Steps</span> <span>▾</span>
+                </button>
+                <div class="solution-content">
+                  <div class="solution-step"><span class="step-num">Step 1:</span> Identify coefficients: a = 1, b = -5, c = 6</div>
+                  <div class="solution-step"><span class="step-num">Step 2:</span> Compute Discriminant: (-5)² - 4(1)(6) = 25 - 24 = 1</div>
+                  <div class="solution-step"><span class="step-num">Step 3:</span> x = (5 ± √1) / 2 -> x = (5 ± 1) / 2</div>
+                  <div class="solution-step"><span class="step-num">Roots:</span> <strong>x₁ = 3, x₂ = 2</strong></div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 2: GEOMETRY
+             ========================================== -->
+        <div class="tab-pane" id="geometry" role="tabpanel">
+          <div class="lesson-grid">
+            
+            <!-- Lesson 1: Area & Perimeter -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">2D Shapes</span>
+                <span class="card-tag">Topic 1</span>
+              </div>
+              <h3>Area & Perimeter of Core Shapes</h3>
+              <p>
+                Perimeter measures the boundary distance around a 2D shape, while Area measures the internal surface space enclosed within it.
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">Circle Area = π · r² | Circumference = 2 · π · r</div>
+                <div class="formula-desc">Triangle Area = ½ · base · height</div>
+              </div>
+
+              <div class="solved-example">
+                <div class="example-question">
+                  <strong>Example:</strong> Find the area of a circle with radius r = 7 cm (use π ≈ 22/7).
+                </div>
+                <button class="solution-toggle" type="button">
+                  <span>Show Solved Steps</span> <span>▾</span>
+                </button>
+                <div class="solution-content">
+                  <div class="solution-step"><span class="step-num">Step 1:</span> Formula: Area = π × r²</div>
+                  <div class="solution-step"><span class="step-num">Step 2:</span> Area = (22/7) × (7 × 7) = (22/7) × 49</div>
+                  <div class="solution-step"><span class="step-num">Result:</span> <strong>Area = 154 cm²</strong></div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Lesson 2: 3D Geometry -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Spatial Solids</span>
+                <span class="card-tag">Topic 2</span>
+              </div>
+              <h3>Volume & Surface Area of Solids</h3>
+              <p>
+                Solid geometry explores 3-dimensional objects that possess width, depth, and height.
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">Sphere Volume = ⁴⁄₃ · π · r³</div>
+                <div class="formula-desc">Cylinder Volume = π · r² · h</div>
+              </div>
+
+              <div class="callout-box">
+                <strong>Real-World Application:</strong> Aerospace engineers use sphere volume formulas to calculate fuel tank capacities and minimize aerodynamic drag.
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 3: TRIGONOMETRY
+             ========================================== -->
+        <div class="tab-pane" id="trigonometry" role="tabpanel">
+          <div class="lesson-grid">
+            
+            <!-- Lesson 1: SOH CAH TOA -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Triangle Ratios</span>
+                <span class="card-tag">Topic 1</span>
+              </div>
+              <h3>SOH-CAH-TOA & Right Triangles</h3>
+              <p>
+                Trigonometry relates the angles and side lengths of triangles. For any right-angled triangle with acute angle θ:
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">sin(θ) = Opp/Hyp | cos(θ) = Adj/Hyp | tan(θ) = Opp/Adj</div>
+                <div class="formula-desc">SOH: Sine Opp Hyp | CAH: Cos Adj Hyp | TOA: Tan Opp Adj</div>
+              </div>
+
+              <div class="callout-box">
+                <strong>The Fundamental Identity:</strong> sin²(θ) + cos²(θ) = 1 (true for every angle!).
+              </div>
+            </article>
+
+            <!-- Lesson 2: Pythagorean Theorem -->
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Theorem</span>
+                <span class="card-tag">Topic 2</span>
+              </div>
+              <h3>The Pythagorean Theorem</h3>
+              <p>
+                In a right-angled triangle, the square of the hypotenuse is equal to the sum of the squares of the other two sides.
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">a² + b² = c²</div>
+                <div class="formula-desc">c is always the hypotenuse (the longest side opposite 90°)</div>
+              </div>
+
+              <div class="solved-example">
+                <div class="example-question">
+                  <strong>Example:</strong> A ladder is placed 6 meters from a wall, reaching a window 8 meters high. How long is the ladder?
+                </div>
+                <button class="solution-toggle" type="button">
+                  <span>Show Solved Steps</span> <span>▾</span>
+                </button>
+                <div class="solution-content">
+                  <div class="solution-step"><span class="step-num">Step 1:</span> a = 6m, b = 8m, ladder = c (hypotenuse)</div>
+                  <div class="solution-step"><span class="step-num">Step 2:</span> c² = 6² + 8² = 36 + 64 = 100</div>
+                  <div class="solution-step"><span class="step-num">Step 3:</span> c = √100 = 10 meters</div>
+                  <div class="solution-step"><span class="step-num">Result:</span> <strong>The ladder is 10 meters long.</strong></div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 4: STATISTICS
+             ========================================== -->
+        <div class="tab-pane" id="statistics" role="tabpanel">
+          <div class="lesson-grid">
+            
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Central Tendency</span>
+                <span class="card-tag">Topic 1</span>
+              </div>
+              <h3>Mean, Median, and Mode</h3>
+              <p>
+                Measures of central tendency summarize an entire distribution of numbers with a single representative benchmark.
+              </p>
+
+              <div class="callout-box">
+                <strong>Mean (Average):</strong> Sum of all numbers divided by the count: μ = (Σx) / N<br><br>
+                <strong>Median:</strong> The middle value when numbers are sorted in order.<br><br>
+                <strong>Mode:</strong> The value that appears most frequently in the dataset.
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Dispersion</span>
+                <span class="card-tag">Topic 2</span>
+              </div>
+              <h3>Standard Deviation & Spread</h3>
+              <p>
+                Standard deviation measures how dispersed the values are relative to the mean. A low standard deviation means data clusters closely around the average.
+              </p>
+
+              <div class="formula-box">
+                <div class="formula-display">σ = √( Σ(x - μ)² / N )</div>
+                <div class="formula-desc">Square root of variance (spread of values)</div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 5: INTERACTIVE CALCULATORS
+             ========================================== -->
+        <div class="tab-pane" id="calculators" role="tabpanel">
+          <div class="calc-container">
+            
+            <!-- Calculator 1: Pythagorean Solver -->
+            <div class="calc-card">
+              <div class="calc-header">
+                <h4>📐 Pythagorean Theorem Solver</h4>
+                <p>Calculate hypotenuse (c) given leg lengths (a) and (b).</p>
+              </div>
+              <div class="calc-input-group">
+                <label for="pythA">Side A Length:</label>
+                <input type="number" id="pythA" class="calc-input" placeholder="e.g. 3" value="3">
+              </div>
+              <div class="calc-input-group">
+                <label for="pythB">Side B Length:</label>
+                <input type="number" id="pythB" class="calc-input" placeholder="e.g. 4" value="4">
+              </div>
+              <button class="btn btn-primary" id="calcPythBtn" style="width: 100%;">
+                <span>Calculate Hypotenuse</span>
+              </button>
+              <div class="calc-result-box">
+                <div class="calc-result-title">Resulting Hypotenuse (c)</div>
+                <div class="calc-result-val" id="pythResult">c = 5.00</div>
+              </div>
+            </div>
+
+            <!-- Calculator 2: Quadratic Solver -->
+            <div class="calc-card">
+              <div class="calc-header">
+                <h4>⚡ Quadratic Equation Solver</h4>
+                <p>Find roots for ax² + bx + c = 0.</p>
+              </div>
+              <div class="calc-input-group">
+                <label for="quadA">Coefficient a (≠ 0):</label>
+                <input type="number" id="quadA" class="calc-input" placeholder="e.g. 1" value="1">
+              </div>
+              <div class="calc-input-group">
+                <label for="quadB">Coefficient b:</label>
+                <input type="number" id="quadB" class="calc-input" placeholder="e.g. -5" value="-5">
+              </div>
+              <div class="calc-input-group">
+                <label for="quadC">Coefficient c:</label>
+                <input type="number" id="quadC" class="calc-input" placeholder="e.g. 6" value="6">
+              </div>
+              <button class="btn btn-primary" id="calcQuadBtn" style="width: 100%;">
+                <span>Solve Quadratic Roots</span>
+              </button>
+              <div class="calc-result-box">
+                <div class="calc-result-title">Calculated Roots</div>
+                <div class="calc-result-val" id="quadResult">Roots: x₁ = 3.00, x₂ = 2.00</div>
+              </div>
+            </div>
+
+            <!-- Calculator 3: Statistics Mean & Median -->
+            <div class="calc-card">
+              <div class="calc-header">
+                <h4>📊 Mean & Median Calculator</h4>
+                <p>Compute central tendencies from a list of numbers.</p>
+              </div>
+              <div class="calc-input-group">
+                <label for="statsInput">Enter Numbers (comma-separated):</label>
+                <input type="text" id="statsInput" class="calc-input" placeholder="e.g. 10, 20, 30, 40, 50" value="10, 25, 30, 45, 60">
+              </div>
+              <button class="btn btn-primary" id="calcStatsBtn" style="width: 100%;">
+                <span>Calculate Statistics</span>
+              </button>
+              <div class="calc-result-box">
+                <div class="calc-result-title">Statistical Summary</div>
+                <div class="calc-result-val" id="statsResult" style="font-size: 1.15rem;">Mean: 34.00 | Median: 30 | Count: 5</div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+        </a>
+        <p class="footer-tagline">
+          Empowering curious minds to explore science, math, coding, and technology.
+        </p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#subjects">All Realms</a></li>
+          <li><a href="quiz.html">Quiz Arena</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Realms</h4>
+        <ul>
+          <li><a href="science.html">Science Lab</a></li>
+          <li><a href="maths.html">Maths Zone</a></li>
+          <li><a href="coding.html">Coding Academy</a></li>
+          <li><a href="ai.html">AI & Technology</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 LearnVerse. Phase 2 Release.</p>
+        <p class="footer-credit">Built with 💜 and 🩵 for future builders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-notification" id="toastNotification">
+    <span class="toast-icon">✨</span>
+    <span class="toast-message" id="toastMessage">Maths Zone Loaded!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

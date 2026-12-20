@@ -1,0 +1,234 @@
+[
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 1,
+    "title": "Components of Food",
+    "overview": "Nutrients, balanced diet, and deficiency diseases."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 2,
+    "title": "Sorting Materials into Groups",
+    "overview": "Lustre, hardness, solubility, transparency, and density."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 3,
+    "title": "Getting to Know Plants",
+    "overview": "Herbs, shrubs, trees, leaf venation, root systems, and flowers."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 4,
+    "title": "Body Movements",
+    "overview": "Human skeleton, joints, cartilage, and animal locomotion."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 5,
+    "title": "Motion and Measurement of Distances",
+    "overview": "SI units of measurement, types of motion (rectilinear, circular, periodic)."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 6,
+    "title": "Light, Shadows and Reflections",
+    "overview": "Luminous vs non-luminous objects, rectilinear propagation, shadow formation."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sci",
+    "subjectName": "Science",
+    "num": 7,
+    "title": "Electricity and Circuits",
+    "overview": "Electric cells, open and closed circuits, conductors, and insulators."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Knowing Our Numbers",
+    "overview": "Place values, estimation, large numbers, and Roman numerals."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Whole Numbers & Integers",
+    "overview": "Number lines, negative numbers, and integers."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Fractions and Decimals",
+    "overview": "Proper, improper, mixed fractions and conversions."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-math",
+    "subjectName": "Mathematics",
+    "num": 4,
+    "title": "Introduction to Algebra",
+    "overview": "Variables, constants, expressions, and linear equations."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sst",
+    "subjectName": "Social Science",
+    "num": 1,
+    "title": "What, Where, How and When? (History)",
+    "overview": "Archaeological sources, manuscripts, and river valley civilizations."
+  },
+  {
+    "class": 6,
+    "subjectId": "c6-sst",
+    "subjectName": "Social Science",
+    "num": 2,
+    "title": "The Earth in the Solar System (Geography)",
+    "overview": "Planets, asteroids, constellations, and the Moon."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-sci",
+    "subjectName": "Science",
+    "num": 1,
+    "title": "Nutrition in Plants",
+    "overview": "Autotrophic vs heterotrophic, photosynthesis, stomata."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-sci",
+    "subjectName": "Science",
+    "num": 2,
+    "title": "Nutrition in Animals",
+    "overview": "Human digestive system, organs, enzymes, and assimilation."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-sci",
+    "subjectName": "Science",
+    "num": 3,
+    "title": "Heat & Temperature",
+    "overview": "Conduction, convection, radiation, and clinical thermometers."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-sci",
+    "subjectName": "Science",
+    "num": 4,
+    "title": "Acids, Bases and Salts",
+    "overview": "Litmus indicators, neutralization, and pH concepts."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-sci",
+    "subjectName": "Science",
+    "num": 5,
+    "title": "Electric Current and its Effects",
+    "overview": "Heating effects, electromagnets, and circuit diagrams."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Integers & Operations",
+    "overview": "Properties of addition, multiplication of positive and negative integers."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Simple Linear Equations",
+    "overview": "Setting up equations and balancing transpositions."
+  },
+  {
+    "class": 7,
+    "subjectId": "c7-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "The Triangle and its Properties",
+    "overview": "Angle sum property, exterior angle theorem, and Pythagoras theorem."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-sci",
+    "subjectName": "Science",
+    "num": 1,
+    "title": "Crop Production and Management",
+    "overview": "Kharif and Rabi crops, ploughing, irrigation, and harvesting."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-sci",
+    "subjectName": "Science",
+    "num": 2,
+    "title": "Microorganisms: Friend and Foe",
+    "overview": "Bacteria, fungi, viruses, antibiotic discovery, and food preservation."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-sci",
+    "subjectName": "Science",
+    "num": 3,
+    "title": "Coal and Petroleum",
+    "overview": "Fossil fuels, carbonisation, fractional distillation, and conservation."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-sci",
+    "subjectName": "Science",
+    "num": 4,
+    "title": "Force and Pressure",
+    "overview": "Contact vs non-contact forces, atmospheric pressure."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-sci",
+    "subjectName": "Science",
+    "num": 5,
+    "title": "Light & The Human Eye",
+    "overview": "Laws of reflection, cornea, retina, rods and cones."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-math",
+    "subjectName": "Mathematics",
+    "num": 1,
+    "title": "Rational Numbers",
+    "overview": "Closure, commutativity, associativity, and density property."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-math",
+    "subjectName": "Mathematics",
+    "num": 2,
+    "title": "Linear Equations in One Variable",
+    "overview": "Solving algebraic equations with variables on both sides."
+  },
+  {
+    "class": 8,
+    "subjectId": "c8-math",
+    "subjectName": "Mathematics",
+    "num": 3,
+    "title": "Squares and Square Roots",
+    "overview": "Prime factorisation, division method, Pythagorean triplets."
+  }
+]

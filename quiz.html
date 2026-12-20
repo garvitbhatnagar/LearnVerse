@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Arena — LearnVerse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LearnVerse Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="url(#quiz-grad)" stroke-width="2.5" />
+            <path d="M10 16L15 21L22 11" stroke="url(#quiz-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="4" fill="#fbbf24" />
+            <defs>
+              <linearGradient id="quiz-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="science.html" class="nav-link">Science Lab</a></li>
+          <li><a href="maths.html" class="nav-link">Maths Zone</a></li>
+          <li><a href="coding.html" class="nav-link">Coding Academy</a></li>
+          <li><a href="ai.html" class="nav-link">AI & Tech</a></li>
+          <li><a href="gk.html" class="nav-link">GK Explorer</a></li>
+          <li><a href="quiz.html" class="nav-link active">Quiz Arena</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="index.html#subjects" class="btn btn-outline nav-cta">All Realms</a>
+        </div>
+      </nav>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="realm-page-hero">
+      <div class="container">
+        <a href="index.html#subjects" class="back-link">
+          <span>← Back to Learning Realms</span>
+        </a>
+        <div class="badge-pill">
+          <span>🏆 Gamified Knowledge Arena</span>
+        </div>
+        <h1 class="realm-hero-title">
+          Enter the <span class="gradient-text-purple">Quiz Arena</span>
+        </h1>
+        <p class="realm-hero-desc">
+          Test your mastery across all 5 realms. Earn +20 Learning XP for every question you conquer. Read instant explanations and climb the leaderboard!
+        </p>
+
+        <!-- Quiz Engine Wrapper -->
+        <div class="quiz-arena-wrapper">
+          <div class="quiz-engine-card">
+            
+            <!-- Progress Bar -->
+            <div class="quiz-progress-bar">
+              <div class="quiz-progress-fill" id="arenaProgressFill"></div>
+            </div>
+
+            <!-- Quiz Active Body -->
+            <div id="arenaCardBody">
+              <div class="quiz-engine-header">
+                <span class="card-tag" id="arenaQuestionNum">Question 1 of 5</span>
+                <span class="quiz-score-badge" id="arenaScore">XP: 0</span>
+              </div>
+
+              <h2 class="quiz-main-question" id="arenaQuestion">
+                Loading question...
+              </h2>
+
+              <div class="quiz-engine-options" id="arenaOptions">
+                <!-- Built dynamically by JavaScript -->
+              </div>
+
+              <!-- Instant Explanation Box -->
+              <div class="quiz-explanation-box" id="arenaFeedback" style="display: none;"></div>
+
+              <div style="margin-top: 1.5rem; text-align: right;">
+                <button class="btn btn-primary" id="arenaNextBtn" style="display: none;">
+                  <span>Next Question →</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Results Card (Hidden until all questions completed) -->
+            <div class="quiz-results-card" id="arenaResultsCard" style="display: none;">
+              <span style="font-size: 3rem;">🎉</span>
+              <h2 style="font-family: var(--font-heading); font-size: 2rem; margin-top: 0.5rem;">Arena Quest Complete!</h2>
+              <p style="color: var(--text-secondary); margin-top: 0.5rem;">Here is your total score earned from this challenge:</p>
+              
+              <div class="quiz-results-score" id="arenaFinalScore">
+                100 / 100 XP
+              </div>
+
+              <div style="margin-top: 2rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                <button class="btn btn-primary" id="arenaRestartBtn">
+                  <span>Restart Challenge 🔄</span>
+                </button>
+                <a href="index.html#subjects" class="btn btn-secondary">
+                  <span>Explore Other Realms 🚀</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+        </a>
+        <p class="footer-tagline">
+          Empowering curious minds to explore science, math, coding, and technology.
+        </p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#subjects">All Realms</a></li>
+          <li><a href="quiz.html">Quiz Arena</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Realms</h4>
+        <ul>
+          <li><a href="science.html">Science Lab</a></li>
+          <li><a href="maths.html">Maths Zone</a></li>
+          <li><a href="coding.html">Coding Academy</a></li>
+          <li><a href="ai.html">AI & Technology</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 LearnVerse. Phase 2 Release.</p>
+        <p class="footer-credit">Built with 💜 and 🩵 for future builders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-notification" id="toastNotification">
+    <span class="toast-icon">✨</span>
+    <span class="toast-message" id="toastMessage">Quiz Arena Initialized!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

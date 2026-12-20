@@ -1,0 +1,74 @@
+[
+  {
+    "class": 10,
+    "subjectId": "c10-sst",
+    "subjectName": "Social Science (Code 087)",
+    "num": 1,
+    "title": "The Rise of Nationalism in Europe (History)",
+    "overview": "French revolution ideas, Frédéric Sorrieu's vision, Giuseppe Mazzini, unification of Germany and Italy."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sst",
+    "subjectName": "Social Science (Code 087)",
+    "num": 2,
+    "title": "Nationalism in India (History)",
+    "overview": "First World War impact, Satyagraha, Non-Cooperation Movement, Dandi March, Civil Disobedience."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sst",
+    "subjectName": "Social Science (Code 087)",
+    "num": 3,
+    "title": "Resources and Development (Geography)",
+    "overview": "Classification of resources, sustainable development, Agenda 21, soil erosion, and soil types of India."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sst",
+    "subjectName": "Social Science (Code 087)",
+    "num": 4,
+    "title": "Power Sharing (Political Science)",
+    "overview": "Case studies of Belgium and Sri Lanka, majoritarianism vs accommodation, forms of power sharing."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-sst",
+    "subjectName": "Social Science (Code 087)",
+    "num": 5,
+    "title": "Development (Economics)",
+    "overview": "National income, per capita income, Human Development Index (HDI), sustainable growth."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-it",
+    "subjectName": "Information Technology (Code 402)",
+    "num": 1,
+    "title": "Digital Documentation (Advanced)",
+    "overview": "Styles, table of contents, mail merge, inserting images in LibreOffice Writer / Word."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-it",
+    "subjectName": "Information Technology (Code 402)",
+    "num": 2,
+    "title": "Electronic Spreadsheet (Advanced)",
+    "overview": "Consolidate data, subtotals, Goal Seek, Solver, scenarios, macros."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-it",
+    "subjectName": "Information Technology (Code 402)",
+    "num": 3,
+    "title": "Database Management System (DBMS)",
+    "overview": "RDBMS concepts, tables, primary keys, foreign keys, SQL queries (SELECT, INSERT, UPDATE, DELETE)."
+  },
+  {
+    "class": 10,
+    "subjectId": "c10-it",
+    "subjectName": "Information Technology (Code 402)",
+    "num": 4,
+    "title": "Web Applications and Security",
+    "overview": "Network topologies, internet protocols, cybersecurity, strong passwords, ergonomics."
+  }
+]

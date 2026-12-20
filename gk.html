@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GK Explorer — LearnVerse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LearnVerse Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="url(#gk-grad)" stroke-width="2.5" />
+            <path d="M10 16L15 21L22 11" stroke="url(#gk-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="4" fill="#06b6d4" />
+            <defs>
+              <linearGradient id="gk-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="science.html" class="nav-link">Science Lab</a></li>
+          <li><a href="maths.html" class="nav-link">Maths Zone</a></li>
+          <li><a href="coding.html" class="nav-link">Coding Academy</a></li>
+          <li><a href="ai.html" class="nav-link">AI & Tech</a></li>
+          <li><a href="gk.html" class="nav-link active">GK Explorer</a></li>
+          <li><a href="quiz.html" class="nav-link">Quiz Arena</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="index.html#subjects" class="btn btn-outline nav-cta">All Realms</a>
+        </div>
+      </nav>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="realm-page-hero">
+      <div class="container">
+        <a href="index.html#subjects" class="back-link">
+          <span>← Back to Learning Realms</span>
+        </a>
+        <div class="badge-pill">
+          <span>🌍 World Knowledge & Heritage</span>
+        </div>
+        <h1 class="realm-hero-title">
+          Expedition: <span class="gradient-text-cyan">GK Explorer</span>
+        </h1>
+        <p class="realm-hero-desc">
+          Expand your knowledge across Geography, History, Science Discoveries, and World Affairs. Click any card below to <strong>flip it</strong> and discover fascinating secrets of our world!
+        </p>
+
+        <!-- Category Tabs -->
+        <div class="tabs-wrapper">
+          <div class="tabs-nav" role="tablist">
+            <button class="tab-btn active" data-tab="geography" role="tab" aria-selected="true">
+              <span>🗺️ Geography</span>
+            </button>
+            <button class="tab-btn" data-tab="history" role="tab" aria-selected="false">
+              <span>🏛️ Ancient History</span>
+            </button>
+            <button class="tab-btn" data-tab="discoveries" role="tab" aria-selected="false">
+              <span>🔭 Scientific Milestones</span>
+            </button>
+            <button class="tab-btn" data-tab="world-affairs" role="tab" aria-selected="false">
+              <span>🌐 Global Affairs</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 1: GEOGRAPHY
+             ========================================== -->
+        <div class="tab-pane active" id="geography" role="tabpanel">
+          <div class="trivia-grid">
+            
+            <div class="trivia-card">
+              <div class="trivia-card-inner">
+                <div class="trivia-front">
+                  <div>
+                    <span class="lesson-badge">Physical Geography</span>
+                    <h3 style="font-size: 1.3rem; margin-top: 1rem;">The Deepest Place on Earth</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">How deep is the Mariana Trench, and what lies at the bottom?</p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip</span> <span>↻</span></div>
+                </div>
+                <div class="trivia-back">
+                  <div>
+                    <span class="lesson-badge" style="background: rgba(6, 182, 212, 0.2); color: #22d3ee;">Revealed</span>
+                    <h3 style="font-size: 1.25rem; margin-top: 0.8rem; color: #38bdf8;">10,994 Meters (36,070 ft)</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6; margin-top: 0.5rem; color: #e2e8f0;">
+                      The Challenger Deep in the Mariana Trench is so deep that if Mount Everest were placed into it, its peak would still be covered by over 2 kilometers of water!
+                    </p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip Back</span> <span>↺</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="trivia-card">
+              <div class="trivia-card-inner">
+                <div class="trivia-front">
+                  <div>
+                    <span class="lesson-badge">Climate Extremes</span>
+                    <h3 style="font-size: 1.3rem; margin-top: 1rem;">The Driest Place on Earth</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">Which desert has riverbeds where rain has not fallen in 500 years?</p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip</span> <span>↻</span></div>
+                </div>
+                <div class="trivia-back">
+                  <div>
+                    <span class="lesson-badge" style="background: rgba(6, 182, 212, 0.2); color: #22d3ee;">Revealed</span>
+                    <h3 style="font-size: 1.25rem; margin-top: 0.8rem; color: #38bdf8;">Atacama Desert, Chile</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6; margin-top: 0.5rem; color: #e2e8f0;">
+                      The Atacama Desert in South America is so dry and hyper-arid that NASA uses its barren landscape to test Mars rover exploration equipment!
+                    </p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip Back</span> <span>↺</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="trivia-card">
+              <div class="trivia-card-inner">
+                <div class="trivia-front">
+                  <div>
+                    <span class="lesson-badge">Continents</span>
+                    <h3 style="font-size: 1.3rem; margin-top: 1rem;">The Island Continent</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">Which country is also a continent, home to the Great Barrier Reef?</p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip</span> <span>↻</span></div>
+                </div>
+                <div class="trivia-back">
+                  <div>
+                    <span class="lesson-badge" style="background: rgba(6, 182, 212, 0.2); color: #22d3ee;">Revealed</span>
+                    <h3 style="font-size: 1.25rem; margin-top: 0.8rem; color: #38bdf8;">Australia</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6; margin-top: 0.5rem; color: #e2e8f0;">
+                      Australia is the only nation on Earth that governs an entire continent! The Great Barrier Reef is the largest living structure on Earth, visible from orbit.
+                    </p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip Back</span> <span>↺</span></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 2: HISTORY
+             ========================================== -->
+        <div class="tab-pane" id="history" role="tabpanel">
+          <div class="trivia-grid">
+            <div class="trivia-card">
+              <div class="trivia-card-inner">
+                <div class="trivia-front">
+                  <div>
+                    <span class="lesson-badge">Ancient Wonders</span>
+                    <h3 style="font-size: 1.3rem; margin-top: 1rem;">The Great Pyramid of Giza</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">For over 3,800 years, this wonder was the tallest human-built structure.</p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip</span> <span>↻</span></div>
+                </div>
+                <div class="trivia-back">
+                  <div>
+                    <span class="lesson-badge" style="background: rgba(139, 92, 246, 0.2); color: #a78bfa;">Historical Fact</span>
+                    <h3 style="font-size: 1.25rem; margin-top: 0.8rem; color: #a78bfa;">2.3 Million Stone Blocks</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6; margin-top: 0.5rem; color: #e2e8f0;">
+                      Built around 2560 BCE for Pharaoh Khufu, the pyramid remained the tallest human structure until the Lincoln Cathedral in England was finished in 1311 CE.
+                    </p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip Back</span> <span>↺</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="trivia-card">
+              <div class="trivia-card-inner">
+                <div class="trivia-front">
+                  <div>
+                    <span class="lesson-badge">Civilizations</span>
+                    <h3 style="font-size: 1.3rem; margin-top: 1rem;">The Indus Valley Civilization</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">Why is Harappa and Mohenjo-Daro celebrated by modern urban planners?</p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip</span> <span>↻</span></div>
+                </div>
+                <div class="trivia-back">
+                  <div>
+                    <span class="lesson-badge" style="background: rgba(139, 92, 246, 0.2); color: #a78bfa;">Historical Fact</span>
+                    <h3 style="font-size: 1.25rem; margin-top: 0.8rem; color: #a78bfa;">Advanced Covered Sanitation</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6; margin-top: 0.5rem; color: #e2e8f0;">
+                      Dating back to 2600 BCE, Harappan cities featured the ancient world's first sophisticated covered sewage and municipal drainage systems, built with baked brick grids.
+                    </p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip Back</span> <span>↺</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 3: DISCOVERIES
+             ========================================== -->
+        <div class="tab-pane" id="discoveries" role="tabpanel">
+          <div class="trivia-grid">
+            <div class="trivia-card">
+              <div class="trivia-card-inner">
+                <div class="trivia-front">
+                  <div>
+                    <span class="lesson-badge">Medicine</span>
+                    <h3 style="font-size: 1.3rem; margin-top: 1rem;">Accidental Discovery of Penicillin</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">How an untidy scientist's vacation saved an estimated 200 million lives.</p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip</span> <span>↻</span></div>
+                </div>
+                <div class="trivia-back">
+                  <div>
+                    <span class="lesson-badge" style="background: rgba(6, 182, 212, 0.2); color: #22d3ee;">Science Milestone</span>
+                    <h3 style="font-size: 1.25rem; margin-top: 0.8rem; color: #38bdf8;">Alexander Fleming (1928)</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6; margin-top: 0.5rem; color: #e2e8f0;">
+                      Upon returning from holiday, Alexander Fleming noticed a Penicillium notatum mold had contaminated a petri dish, killing the surrounding Staphylococcus bacteria!
+                    </p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip Back</span> <span>↺</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="trivia-card">
+              <div class="trivia-card-inner">
+                <div class="trivia-front">
+                  <div>
+                    <span class="lesson-badge">Space Discovery</span>
+                    <h3 style="font-size: 1.3rem; margin-top: 1rem;">The First Exoplanet</h3>
+                    <p style="color: var(--text-secondary); margin-top: 0.5rem;">When did humanity confirm the existence of planets orbiting other stars?</p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip</span> <span>↻</span></div>
+                </div>
+                <div class="trivia-back">
+                  <div>
+                    <span class="lesson-badge" style="background: rgba(6, 182, 212, 0.2); color: #22d3ee;">Science Milestone</span>
+                    <h3 style="font-size: 1.25rem; margin-top: 0.8rem; color: #38bdf8;">51 Pegasi b (1995)</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6; margin-top: 0.5rem; color: #e2e8f0;">
+                      Astronomers Michel Mayor and Didier Queloz confirmed 51 Pegasi b, a gas giant orbiting a sun-like star 50 light-years away, winning the 2019 Nobel Prize in Physics.
+                    </p>
+                  </div>
+                  <div class="flip-hint"><span>Click to Flip Back</span> <span>↺</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 4: GLOBAL AFFAIRS (Sample Overview)
+             ========================================== -->
+        <div class="tab-pane" id="world-affairs" role="tabpanel">
+          <div class="lesson-grid">
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Global Governance</span>
+                <span class="card-tag">Overview</span>
+              </div>
+              <h3>The United Nations & Sustainable Goals</h3>
+              <p>
+                Founded in 1945 with 193 member states, the UN coordinates international law, security, economic development, and humanitarian aid.
+              </p>
+
+              <div class="callout-box">
+                <strong>17 Global Goals (SDGs):</strong> Clean Water, Affordable Clean Energy, Quality Education, Climate Action, and Zero Hunger by 2030.
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Space Economy</span>
+                <span class="card-tag">Frontier</span>
+              </div>
+              <h3>The Artemis Accords & Lunar Bases</h3>
+              <p>
+                An international cooperation framework designed to guide civil space exploration, lunar resource utilization, and peaceful missions to Mars.
+              </p>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+        </a>
+        <p class="footer-tagline">
+          Empowering curious minds to explore science, math, coding, and technology.
+        </p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#subjects">All Realms</a></li>
+          <li><a href="quiz.html">Quiz Arena</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Realms</h4>
+        <ul>
+          <li><a href="science.html">Science Lab</a></li>
+          <li><a href="maths.html">Maths Zone</a></li>
+          <li><a href="coding.html">Coding Academy</a></li>
+          <li><a href="ai.html">AI & Technology</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 LearnVerse. Phase 2 Release.</p>
+        <p class="footer-credit">Built with 💜 and 🩵 for future builders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding Academy — LearnVerse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Glows -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LearnVerse Home">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="url(#code-grad)" stroke-width="2.5" />
+            <path d="M10 16L15 21L22 11" stroke="url(#code-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="16" r="4" fill="#06b6d4" />
+            <defs>
+              <linearGradient id="code-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8b5cf6" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="science.html" class="nav-link">Science Lab</a></li>
+          <li><a href="maths.html" class="nav-link">Maths Zone</a></li>
+          <li><a href="coding.html" class="nav-link active">Coding Academy</a></li>
+          <li><a href="ai.html" class="nav-link">AI & Tech</a></li>
+          <li><a href="gk.html" class="nav-link">GK Explorer</a></li>
+          <li><a href="quiz.html" class="nav-link">Quiz Arena</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="index.html#subjects" class="btn btn-outline nav-cta">All Realms</a>
+        </div>
+      </nav>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="realm-page-hero">
+      <div class="container">
+        <a href="index.html#subjects" class="back-link">
+          <span>← Back to Learning Realms</span>
+        </a>
+        <div class="badge-pill">
+          <span>💻 Interactive Programming</span>
+        </div>
+        <h1 class="realm-hero-title">
+          Build with the <span class="gradient-text-cyan">Coding Academy</span>
+        </h1>
+        <p class="realm-hero-desc">
+          Learn to build software by writing real code. Explore beginner-friendly lessons across HTML, CSS, JavaScript, and Python, then test your skills in the live interactive playground!
+        </p>
+
+        <!-- Category Tabs -->
+        <div class="tabs-wrapper">
+          <div class="tabs-nav" role="tablist">
+            <button class="tab-btn active" data-tab="html" role="tab" aria-selected="true">
+              <span>🌐 HTML</span>
+            </button>
+            <button class="tab-btn" data-tab="css" role="tab" aria-selected="false">
+              <span>🎨 CSS</span>
+            </button>
+            <button class="tab-btn" data-tab="javascript" role="tab" aria-selected="false">
+              <span>⚡ JavaScript</span>
+            </button>
+            <button class="tab-btn" data-tab="python" role="tab" aria-selected="false">
+              <span>🐍 Python</span>
+            </button>
+            <button class="tab-btn" data-tab="playground" role="tab" aria-selected="false">
+              <span>🚀 Live Code Playground</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 1: HTML
+             ========================================== -->
+        <div class="tab-pane active" id="html" role="tabpanel">
+          <div class="lesson-grid">
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Markup Structure</span>
+                <span class="card-tag">Lesson 1</span>
+              </div>
+              <h3>HTML: The Skeleton of the Web</h3>
+              <p>
+                HTML (HyperText Markup Language) defines the structure and meaning of web content using tags enclosed in angle brackets.
+              </p>
+
+              <div class="code-window">
+                <div class="code-window-top">
+                  <div class="code-dots">
+                    <span class="code-dot dot-red"></span>
+                    <span class="code-dot dot-yellow"></span>
+                    <span class="code-dot dot-green"></span>
+                  </div>
+                  <span class="code-lang">HTML</span>
+                </div>
+                <pre class="code-pre"><code><span class="code-tag">&lt;div</span> <span class="code-attr">class=</span><span class="code-val">"card"</span><span class="code-tag">&gt;</span>
+  <span class="code-tag">&lt;h1&gt;</span>Hello, LearnVerse!<span class="code-tag">&lt;/h1&gt;</span>
+  <span class="code-tag">&lt;p&gt;</span>My first webpage is awesome.<span class="code-tag">&lt;/p&gt;</span>
+  <span class="code-tag">&lt;button&gt;</span>Click Me<span class="code-tag">&lt;/button&gt;</span>
+<span class="code-tag">&lt;/div&gt;</span></code></pre>
+              </div>
+
+              <div class="callout-box">
+                <strong>Core Rule:</strong> Most HTML elements have an opening tag like <code>&lt;p&gt;</code> and a closing tag with a slash like <code>&lt;/p&gt;</code>.
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Media & Links</span>
+                <span class="card-tag">Lesson 2</span>
+              </div>
+              <h3>Hyperlinks & Images</h3>
+              <p>
+                The power of the web comes from linking pages together with anchor tags (<code>&lt;a&gt;</code>) and displaying multimedia.
+              </p>
+
+              <div class="code-window">
+                <div class="code-window-top">
+                  <div class="code-dots">
+                    <span class="code-dot dot-red"></span>
+                    <span class="code-dot dot-yellow"></span>
+                    <span class="code-dot dot-green"></span>
+                  </div>
+                  <span class="code-lang">HTML</span>
+                </div>
+                <pre class="code-pre"><code><span class="code-cmt">&lt;!-- Creating a link to another site --&gt;</span>
+<span class="code-tag">&lt;a</span> <span class="code-attr">href=</span><span class="code-val">"https://learnverse.io"</span> <span class="code-attr">target=</span><span class="code-val">"_blank"</span><span class="code-tag">&gt;</span>
+  Visit LearnVerse
+<span class="code-tag">&lt;/a&gt;</span>
+
+<span class="code-cmt">&lt;!-- Embedding an image --&gt;</span>
+<span class="code-tag">&lt;img</span> <span class="code-attr">src=</span><span class="code-val">"galaxy.png"</span> <span class="code-attr">alt=</span><span class="code-val">"Deep Space Galaxy"</span><span class="code-tag">&gt;</span></code></pre>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 2: CSS
+             ========================================== -->
+        <div class="tab-pane" id="css" role="tabpanel">
+          <div class="lesson-grid">
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Styling & Colors</span>
+                <span class="card-tag">Lesson 1</span>
+              </div>
+              <h3>CSS: The Art of Visual Design</h3>
+              <p>
+                Cascading Style Sheets (CSS) control the visual presentation: colors, typography, spacing, and layouts.
+              </p>
+
+              <div class="code-window">
+                <div class="code-window-top">
+                  <div class="code-dots">
+                    <span class="code-dot dot-red"></span>
+                    <span class="code-dot dot-yellow"></span>
+                    <span class="code-dot dot-green"></span>
+                  </div>
+                  <span class="code-lang">CSS</span>
+                </div>
+                <pre class="code-pre"><code><span class="code-tag">.hero-card</span> {
+  <span class="code-prop">background</span>: <span class="code-val">#0d1527</span>;
+  <span class="code-prop">color</span>: <span class="code-val">#f8fafc</span>;
+  <span class="code-prop">border-radius</span>: <span class="code-val">16px</span>;
+  <span class="code-prop">padding</span>: <span class="code-val">24px</span>;
+  <span class="code-prop">box-shadow</span>: <span class="code-val">0 10px 30px rgba(6, 182, 212, 0.3)</span>;
+  <span class="code-prop">transition</span>: <span class="code-val">transform 0.3s ease</span>;
+}
+
+<span class="code-tag">.hero-card:hover</span> {
+  <span class="code-prop">transform</span>: <span class="code-val">translateY(-8px)</span>;
+}</code></pre>
+              </div>
+
+              <div class="callout-box">
+                <strong>CSS Box Model:</strong> Every element is wrapped in a box of <strong>Content</strong>, <strong>Padding</strong> (internal space), <strong>Border</strong>, and <strong>Margin</strong> (external space).
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Layout Engine</span>
+                <span class="card-tag">Lesson 2</span>
+              </div>
+              <h3>Flexbox & Responsive Centering</h3>
+              <p>
+                Flexbox makes centering elements horizontally and vertically simple and robust on all screen sizes.
+              </p>
+
+              <div class="code-window">
+                <div class="code-window-top">
+                  <div class="code-dots">
+                    <span class="code-dot dot-red"></span>
+                    <span class="code-dot dot-yellow"></span>
+                    <span class="code-dot dot-green"></span>
+                  </div>
+                  <span class="code-lang">CSS</span>
+                </div>
+                <pre class="code-pre"><code><span class="code-tag">.nav-container</span> {
+  <span class="code-prop">display</span>: <span class="code-val">flex</span>;
+  <span class="code-prop">justify-content</span>: <span class="code-val">space-between</span>; <span class="code-cmt">/* push items apart */</span>
+  <span class="code-prop">align-items</span>: <span class="code-val">center</span>;         <span class="code-cmt">/* vertical center */</span>
+  <span class="code-prop">gap</span>: <span class="code-val">1rem</span>;
+}</code></pre>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 3: JAVASCRIPT
+             ========================================== -->
+        <div class="tab-pane" id="javascript" role="tabpanel">
+          <div class="lesson-grid">
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Dynamic Web</span>
+                <span class="card-tag">Lesson 1</span>
+              </div>
+              <h3>Variables, Functions & Clicks</h3>
+              <p>
+                JavaScript brings websites to life by reacting to user clicks, calculating results, and updating content dynamically.
+              </p>
+
+              <div class="code-window">
+                <div class="code-window-top">
+                  <div class="code-dots">
+                    <span class="code-dot dot-red"></span>
+                    <span class="code-dot dot-yellow"></span>
+                    <span class="code-dot dot-green"></span>
+                  </div>
+                  <span class="code-lang">JavaScript</span>
+                </div>
+                <pre class="code-pre"><code><span class="code-cmt">// 1. Select the button from HTML</span>
+<span class="code-kw">const</span> btn = document.<span class="code-fn">getElementById</span>(<span class="code-val">'myBtn'</span>);
+
+<span class="code-cmt">// 2. Listen for a click event</span>
+btn.<span class="code-fn">addEventListener</span>(<span class="code-val">'click'</span>, () => {
+  <span class="code-kw">const</span> score = <span class="code-val">100</span>;
+  <span class="code-fn">alert</span>(<span class="code-val">`Congratulations! Your score is ${score}!`</span>);
+});</code></pre>
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Conditionals & Loops</span>
+                <span class="card-tag">Lesson 2</span>
+              </div>
+              <h3>Logic & Decision Making</h3>
+              <p>
+                Programming allows your computer to make decisions using <code>if / else</code> conditions and loop through lists of data.
+              </p>
+
+              <div class="code-window">
+                <div class="code-window-top">
+                  <div class="code-dots">
+                    <span class="code-dot dot-red"></span>
+                    <span class="code-dot dot-yellow"></span>
+                    <span class="code-dot dot-green"></span>
+                  </div>
+                  <span class="code-lang">JavaScript</span>
+                </div>
+                <pre class="code-pre"><code><span class="code-kw">const</span> topics = [<span class="code-val">'Science'</span>, <span class="code-val">'Math'</span>, <span class="code-val">'Coding'</span>];
+
+<span class="code-cmt">// Loop through each topic</span>
+topics.<span class="code-fn">forEach</span>(topic => {
+  <span class="code-kw">if</span> (topic === <span class="code-val">'Coding'</span>) {
+    console.<span class="code-fn">log</span>(<span class="code-val">"I love coding! 💻"</span>);
+  } <span class="code-kw">else</span> {
+    console.<span class="code-fn">log</span>(<span class="code-val">`Learning: ${topic}`</span>);
+  }
+});</code></pre>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 4: PYTHON
+             ========================================== -->
+        <div class="tab-pane" id="python" role="tabpanel">
+          <div class="lesson-grid">
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Clean Syntax</span>
+                <span class="card-tag">Lesson 1</span>
+              </div>
+              <h3>Python: The Beginner's Favorite</h3>
+              <p>
+                Python is widely considered the friendliest first programming language due to its readable, English-like syntax and vast versatility.
+              </p>
+
+              <div class="code-window">
+                <div class="code-window-top">
+                  <div class="code-dots">
+                    <span class="code-dot dot-red"></span>
+                    <span class="code-dot dot-yellow"></span>
+                    <span class="code-dot dot-green"></span>
+                  </div>
+                  <span class="code-lang">Python 3</span>
+                </div>
+                <pre class="code-pre"><code><span class="code-cmt"># Define a friendly greeting function</span>
+<span class="code-kw">def</span> <span class="code-fn">greet_student</span>(name, realm):
+    <span class="code-kw">return</span> <span class="code-val">f"Welcome {name} to {realm}!"</span>
+
+<span class="code-cmt"># Call the function</span>
+message = <span class="code-fn">greet_student</span>(<span class="code-val">"Piyush"</span>, <span class="code-val">"LearnVerse"</span>)
+<span class="code-fn">print</span>(message)</code></pre>
+              </div>
+
+              <div class="callout-box">
+                <strong>Indentation Matters:</strong> Unlike other languages that use curly braces <code>{}</code>, Python uses whitespace indentation to define code blocks!
+              </div>
+            </article>
+
+            <article class="lesson-card">
+              <div class="lesson-header">
+                <span class="lesson-badge">Data & AI</span>
+                <span class="card-tag">Lesson 2</span>
+              </div>
+              <h3>Lists & Dictionaries</h3>
+              <p>
+                Python excels at data science, AI algorithms, and rapid prototyping because of its powerful built-in data structures.
+              </p>
+
+              <div class="code-window">
+                <div class="code-window-top">
+                  <div class="code-dots">
+                    <span class="code-dot dot-red"></span>
+                    <span class="code-dot dot-yellow"></span>
+                    <span class="code-dot dot-green"></span>
+                  </div>
+                  <span class="code-lang">Python 3</span>
+                </div>
+                <pre class="code-pre"><code><span class="code-cmt"># Storing student records in a dictionary</span>
+student = {
+    <span class="code-val">"name"</span>: <span class="code-val">"Alex"</span>,
+    <span class="code-val">"xp"</span>: <span class="code-val">120</span>,
+    <span class="code-val">"badges"</span>: [<span class="code-val">"Fast Learner"</span>, <span class="code-val">"Math Wizard"</span>]
+}
+
+<span class="code-fn">print</span>(student[<span class="code-val">"name"</span>], <span class="code-val">"has"</span>, student[<span class="code-val">"xp"</span>], <span class="code-val">"XP!"</span>)</code></pre>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TAB 5: LIVE CODE PLAYGROUND
+             ========================================== -->
+        <div class="tab-pane" id="playground" role="tabpanel">
+          <div class="playground-container">
+            <div class="section-header" style="margin-bottom: 1.5rem; text-align: left; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+              <div>
+                <span class="badge-pill">Interactive Sandbox ⚡</span>
+                <h2 style="font-size: 1.8rem; margin: 0.6rem 0;">HTML & CSS Live Editor</h2>
+                <p style="color: var(--text-secondary);">
+                  Edit the HTML and CSS below, or launch our full multi-file IDE with JavaScript!
+                </p>
+              </div>
+              <a href="playground.html" class="btn btn-primary">
+                <span>Launch Full Pro Playground 🚀</span>
+              </a>
+            </div>
+
+            <div class="playground-editor-grid">
+              <div class="editor-box">
+                <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--accent-cyan-light);">
+                  HTML & CSS Editor:
+                </label>
+                <textarea id="codeEditor" spellcheck="false">&lt;style&gt;
+  body {
+    font-family: sans-serif;
+    background: #0f172a;
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+  .card {
+    background: #1e293b;
+    border: 2px solid #06b6d4;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 8px 24px rgba(6, 182, 212, 0.3);
+  }
+  h2 { color: #38bdf8; margin: 0 0 10px; }
+  button {
+    background: #8b5cf6;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+&lt;/style&gt;
+
+&lt;div class="card"&gt;
+  &lt;h2&gt;🚀 Hello LearnVerse!&lt;/h2&gt;
+  &lt;p&gt;Edit this text and click Run Code!&lt;/p&gt;
+  &lt;button onclick="alert('Coding is awesome!')"&gt;Click Me!&lt;/button&gt;
+&lt;/div&gt;</textarea>
+                <button class="btn btn-primary" id="runCodeBtn" style="margin-top: 1rem; width: 100%;">
+                  <span>Run Code ⚡</span>
+                </button>
+              </div>
+
+              <div class="preview-container">
+                <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--accent-purple-light);">
+                  Live Preview Output:
+                </label>
+                <div class="preview-box">
+                  <iframe id="codePreview" title="Live Code Preview"></iframe>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="index.html" class="brand-logo">
+          <span class="logo-text">Learn<span class="text-accent">Verse</span></span>
+        </a>
+        <p class="footer-tagline">
+          Empowering curious minds to explore science, math, coding, and technology.
+        </p>
+      </div>
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#subjects">All Realms</a></li>
+          <li><a href="quiz.html">Quiz Arena</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Realms</h4>
+        <ul>
+          <li><a href="science.html">Science Lab</a></li>
+          <li><a href="maths.html">Maths Zone</a></li>
+          <li><a href="coding.html">Coding Academy</a></li>
+          <li><a href="ai.html">AI & Technology</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 LearnVerse. Phase 2 Release.</p>
+        <p class="footer-credit">Built with 💜 and 🩵 for future builders.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-notification" id="toastNotification">
+    <span class="toast-icon">✨</span>
+    <span class="toast-message" id="toastMessage">Coding Academy Loaded!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
